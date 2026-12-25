@@ -1,0 +1,31 @@
+<svg width="554" height="150" viewBox="0 0 554 150" xmlns="http://www.w3.org/2000/svg"><rect width="554" height="150" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="8" y="63" width="538" height="80" rx="20" fill="#e4efff" stroke="none" stroke-width="1"/>
+<path d="M52 102 L150 83" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M150 83 L283 116" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M283 116 L411 84" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M411 84 L511 108" fill="none" stroke="#195eac" stroke-width="3"/>
+<circle cx="52" cy="102" r="7" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="52" y="107.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="150" cy="83" r="7" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="150" y="88.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="283" cy="116" r="7" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="283" y="121.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="411" cy="84" r="7" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="411" y="89.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="511" cy="108" r="7" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="511" y="113.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<path d="M52 32 L52 95" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<circle cx="52" cy="22" r="10" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="52" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<path d="M256.04 31.53 L280.87 109.33" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<circle cx="253" cy="22" r="10" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="253" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<path d="M438.41 30.89 L414.21 77.78" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<circle cx="443" cy="22" r="10" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="443" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<path d="M64 22 L241 22" fill="none" stroke="#bc4228" stroke-width="1.7" stroke-dasharray="5 5"/>
+<text x="150" y="26.77" font-size="14.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">forbidden</text>
+<text x="498" y="27.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">U</text>
+<text x="369" y="51.77" font-size="14.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">1 edge each</text>
+<text x="129" y="131.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">MST of G − U</text>
+</g></svg>

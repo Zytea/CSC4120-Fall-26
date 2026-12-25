@@ -1,0 +1,85 @@
+<svg width="762" height="231" viewBox="0 0 762 231" xmlns="http://www.w3.org/2000/svg"><rect width="762" height="231" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M404 22 L404 227" fill="none" stroke="#bc4228" stroke-width="1.9" stroke-dasharray="5 4"/>
+<path d="M42.9 103.54 L119.85 46.8" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M121.35 50.51 L126.29 42.06 L116.75 44.28 L121.35 50.51" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="80.61" y="60.39" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="88.54" y="76.51" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<path d="M47 116 L114 116" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<path d="M113 119.87 L122 116 L113 112.13 L113 119.87" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="80.61" y="106.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="88.54" y="122.61" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">5</text>
+<path d="M42.97 128.37 L119.76 184.33" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M116.67 186.87 L126.22 189.04 L121.23 180.61 L116.67 186.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="75.68" y="152.08" width="25.72" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="88.54" y="168.2" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">10</text>
+<path d="M144 50 L144 86" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M140.13 85 L144 94 L147.87 85 L140.13 85" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="136.07" y="65.61" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="144" y="81.73" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">7</text>
+<path d="M144 137 L144 172" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M140.13 171 L144 180 L147.87 171 L140.13 171" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="136.07" y="152.08" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="144" y="168.2" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">8</text>
+<path d="M165 116 L240 116" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<path d="M239 119.87 L248 116 L239 112.13 L239 119.87" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="202.85" y="106.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="210.78" y="122.61" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">3</text>
+<path d="M161.34 190.16 L245.22 132.91" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M246.58 136.67 L251.83 128.4 L242.21 130.28 L246.58 136.67" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="202.85" y="146.92" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="210.78" y="163.05" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<path d="M278.49 135.21 L295.88 174.56" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M291.93 175.21 L299.11 181.88 L299.01 172.08 L291.93 175.21" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="282.21" y="152.08" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="290.14" y="168.2" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">7</text>
+<path d="M289.73 108.8 L430.82 57.29" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<path d="M431.21 61.27 L438.33 54.54 L428.55 54 L431.21 61.27" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="350.9" y="74.07" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="358.83" y="90.19" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">1</text>
+<path d="M480 47 L538 47" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<path d="M537 50.87 L546 47 L537 43.13 L537 50.87" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="508.84" y="37.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="516.77" y="53.63" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">4</text>
+<path d="M568 68 L568 172" fill="none" stroke="#0f7666" stroke-width="2.8"/>
+<path d="M564.13 171 L568 180 L571.87 171 L564.13 171" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="560.07" y="119.65" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="568" y="135.77" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">8</text>
+<path d="M329 202 L538 202" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M537 205.87 L546 202 L537 198.13 L537 205.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="437.87" y="192.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="445.8" y="208.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<path d="M583.9 188.28 L647.29 133.6" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M649.06 137.18 L653.34 128.37 L644 131.32 L649.06 137.18" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="609.2" y="145.86" width="25.72" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="622.06" y="161.99" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">12</text>
+<path d="M682.48 130.89 L717.18 177.87" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M713.47 179.36 L721.93 184.3 L719.69 174.77 L713.47 179.36" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="691.59" y="151.14" width="25.72" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="704.45" y="167.26" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">10</text>
+<path d="M589 202 L705 202" fill="none" stroke="#182e40" stroke-width="2.8"/>
+<path d="M704 205.87 L713 202 L704 198.13 L704 205.87" fill="#182e40" stroke="#182e40" stroke-width="1"/>
+<rect x="643.65" y="192.5" width="25.72" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="656.51" y="208.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">10</text>
+<circle cx="26" cy="116" r="18" stroke="#182e40" fill="#e4efff" stroke-width="1.9"/>
+<text x="26" y="122.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">s</text>
+<circle cx="144" cy="29" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="144" y="35.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">WA</text>
+<circle cx="144" cy="116" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="144" y="122.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">OR</text>
+<circle cx="144" cy="202" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="144" y="208.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">CA</text>
+<circle cx="270" cy="116" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="270" y="122.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">NV</text>
+<circle cx="308" cy="202" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="308" y="208.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">AZ</text>
+<circle cx="459" cy="47" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="459" y="53.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">UT</text>
+<circle cx="568" cy="47" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="568" y="53.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">NM</text>
+<circle cx="568" cy="202" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="568" y="208.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">CO</text>
+<circle cx="670" cy="114" r="21" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="670" y="120.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">TX</text>
+<circle cx="735" cy="202" r="18" stroke="#182e40" fill="#daf3ed" stroke-width="1.9"/>
+<text x="735" y="208.62" font-size="19.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">t</text>
+</g></svg>

@@ -1,0 +1,44 @@
+<svg width="745" height="185" viewBox="0 0 745 185" xmlns="http://www.w3.org/2000/svg"><rect width="745" height="185" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="65" y="30.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Amount</text>
+<text x="65" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Min coins</text>
+<text x="163" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="133.5" y="46.5" width="59" height="35" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="163" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">0</text>
+<text x="227" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<rect x="197.5" y="46.5" width="59" height="35" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="227" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<text x="291" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<rect x="261.5" y="46.5" width="59" height="35" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="291" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<text x="355" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">3</text>
+<rect x="325.5" y="46.5" width="59" height="35" rx="4" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="355" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<text x="419" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">4</text>
+<rect x="389.5" y="46.5" width="59" height="35" rx="4" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="419" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">1</text>
+<text x="483" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<rect x="453.5" y="46.5" width="59" height="35" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="483" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<text x="547" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">6</text>
+<rect x="517.5" y="46.5" width="59" height="35" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="547" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<text x="611" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">7</text>
+<rect x="581.5" y="46.5" width="59" height="35" rx="4" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="611" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<text x="675" y="30.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">8</text>
+<rect x="645.5" y="46.5" width="59" height="35" rx="4" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="675" y="70.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">2</text>
+<path d="M355 85 L355 158 L688 158 L688 94" fill="none" stroke="#195eac" stroke-width="1.8"/>
+<path d="M691.87 94 L688 85 L684.13 94 L691.87 94" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="509.5" y="145.5" width="24" height="25" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="521.5" y="164.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<path d="M419 85 L419 126 L675 126 L675 94" fill="none" stroke="#0f7666" stroke-width="1.8"/>
+<path d="M678.87 94 L675 85 L671.13 94 L678.87 94" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="535" y="113.5" width="24" height="25" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="547" y="132.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">4</text>
+<path d="M611 85 L611 101 L662 101 L662 94" fill="none" stroke="#195eac" stroke-width="1.8"/>
+<path d="M665.87 94 L662 85 L658.13 94 L665.87 94" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="624.5" y="88.5" width="24" height="25" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="636.5" y="107.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<text x="65" y="133.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Last coin</text>
+</g></svg>

@@ -1,0 +1,85 @@
+<svg width="718" height="213" viewBox="0 0 718 213" xmlns="http://www.w3.org/2000/svg"><rect width="718" height="213" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="180" y="21.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">First choice  ·  a</text>
+<path d="M179 150 L79 120" fill="none" stroke="#195eac" stroke-width="2.25"/>
+<path d="M179 150 L82 190" fill="none" stroke="#195eac" stroke-width="2.25"/>
+<path d="M179 150 L282 120" fill="none" stroke="#195eac" stroke-width="2.25"/>
+<path d="M179 150 L111 88" fill="none" stroke="#195eac" stroke-width="2.25"/>
+<path d="M179 150 L179 82" fill="none" stroke="#195eac" stroke-width="2.25"/>
+<path d="M179 150 L247 88" fill="none" stroke="#195eac" stroke-width="2.25"/>
+<path d="M79 120 L22 157" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M79 120 L82 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M22 157 L82 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M282 120 L337 157" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M282 120 L282 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M337 157 L282 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M111 88 L179 40" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M179 82 L179 40" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M247 88 L179 40" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M111 88 L179 82" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M179 82 L247 88" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M111 88 Q179 144 247 88" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="179" cy="150" r="15" stroke="#195eac" fill="#e4efff" stroke-width="1.6"/>
+<text x="179" y="156.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">a</text>
+<circle cx="79" cy="120" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="79" y="126.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">b</text>
+<circle cx="22" cy="157" r="15" stroke="#bc4228" fill="#ffe8df" stroke-width="1.6"/>
+<text x="22" y="163.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">c</text>
+<circle cx="82" cy="190" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="82" y="196.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">d</text>
+<circle cx="282" cy="120" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="282" y="126.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">e</text>
+<circle cx="282" cy="190" r="15" stroke="#bc4228" fill="#ffe8df" stroke-width="1.6"/>
+<text x="282" y="196.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">g</text>
+<circle cx="337" cy="157" r="15" stroke="#bc4228" fill="#ffe8df" stroke-width="1.6"/>
+<text x="337" y="163.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">f</text>
+<circle cx="111" cy="88" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="111" y="94.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">h</text>
+<circle cx="179" cy="82" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="179" y="88.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">i</text>
+<circle cx="247" cy="88" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="247" y="94.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">k</text>
+<circle cx="179" cy="40" r="15" stroke="#bc4228" fill="#ffe8df" stroke-width="1.6"/>
+<text x="179" y="46.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">j</text>
+<path d="M359 8 L359 205" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="539" y="21.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3 sites  ·  b, e, i</text>
+<path d="M538 150 L438 120" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M538 150 L441 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M538 150 L641 120" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M538 150 L470 88" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M538 150 L538 82" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M538 150 L606 88" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M438 120 L381 157" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M438 120 L441 190" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M381 157 L441 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M641 120 L696 157" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M641 120 L641 190" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M696 157 L641 190" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M470 88 L538 40" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M538 82 L538 40" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M606 88 L538 40" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M470 88 L538 82" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M538 82 L606 88" fill="none" stroke="#0f7666" stroke-width="2.25"/>
+<path d="M470 88 Q538 144 606 88" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="538" cy="150" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="538" y="156.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">a</text>
+<circle cx="438" cy="120" r="15" stroke="#0f7666" fill="#daf3ed" stroke-width="1.6"/>
+<text x="438" y="126.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">b</text>
+<circle cx="381" cy="157" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="381" y="163.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">c</text>
+<circle cx="441" cy="190" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="441" y="196.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">d</text>
+<circle cx="641" cy="120" r="15" stroke="#0f7666" fill="#daf3ed" stroke-width="1.6"/>
+<text x="641" y="126.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">e</text>
+<circle cx="641" cy="190" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="641" y="196.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">g</text>
+<circle cx="696" cy="157" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="696" y="163.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">f</text>
+<circle cx="470" cy="88" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="470" y="94.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">h</text>
+<circle cx="538" cy="82" r="15" stroke="#0f7666" fill="#daf3ed" stroke-width="1.6"/>
+<text x="538" y="88.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">i</text>
+<circle cx="606" cy="88" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="606" y="94.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">k</text>
+<circle cx="538" cy="40" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<text x="538" y="46.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">j</text>
+</g></svg>

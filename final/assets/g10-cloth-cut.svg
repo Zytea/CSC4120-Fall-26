@@ -1,0 +1,21 @@
+<svg width="589" height="164" viewBox="0 0 589 164" xmlns="http://www.w3.org/2000/svg"><rect width="589" height="164" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M295 8 L295 156" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="169" y="19.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Vertical cut</text>
+<rect x="59" y="34" width="220" height="101" rx="0" fill="#fff1c7" stroke="#526578" stroke-width="1.6"/>
+<rect x="59" y="34" width="90" height="101" rx="0" fill="#e4efff" stroke="#526578" stroke-width="1.6"/>
+<path d="M149 27 L149 143" fill="none" stroke="#bc4228" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="37" y="90.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">y</text>
+<text x="104" y="154.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">k</text>
+<text x="214" y="154.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">x − k</text>
+<text x="104" y="90.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[k, y]</text>
+<text x="214" y="90.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">DP[x − k, y]</text>
+<text x="464" y="19.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Horizontal cut</text>
+<rect x="354" y="34" width="220" height="101" rx="0" fill="#fff1c7" stroke="#526578" stroke-width="1.6"/>
+<rect x="354" y="34" width="220" height="42" rx="0" fill="#e4efff" stroke="#526578" stroke-width="1.6"/>
+<path d="M347 76 L581 76" fill="none" stroke="#bc4228" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="327" y="60.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">k</text>
+<text x="327" y="110.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">y − k</text>
+<text x="464" y="154.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">x</text>
+<text x="464" y="60.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[x, k]</text>
+<text x="464" y="110.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">DP[x, y − k]</text>
+</g></svg>

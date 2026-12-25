@@ -1,0 +1,27 @@
+<svg width="623" height="150" viewBox="0 0 623 150" xmlns="http://www.w3.org/2000/svg"><rect width="623" height="150" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="8" y="6" width="233" height="138" rx="18" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="381" y="6" width="233" height="138" rx="18" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="126" y="26.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Component of s</text>
+<text x="495" y="26.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Component of t</text>
+<path d="M312 8 L312 142" fill="none" stroke="#526578" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M69.67 82.86 L191.09 56.84" fill="none" stroke="#195eac" stroke-width="3"/>
+<text x="119" y="55.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Tree path</text>
+<path d="M199 56 L424 56" fill="none" stroke="#bc4228" stroke-width="3"/>
+<rect x="283.28" y="46" width="16.44" height="20" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="291.5" y="62.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">e</text>
+<path d="M431.91 56.84 L553.33 82.86" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M69.62 89.34 L191.1 117.11" fill="none" stroke="#0f7666" stroke-width="3"/>
+<text x="119" y="129.37" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Other path</text>
+<path d="M199 118 L424 118" fill="none" stroke="#0f7666" stroke-width="3"/>
+<rect x="274.28" y="108" width="34.44" height="20" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="291.5" y="124.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">e′</text>
+<path d="M431.9 117.11 L553.38 89.34" fill="none" stroke="#0f7666" stroke-width="3"/>
+<circle cx="55" cy="86" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="55" y="91.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">s</text>
+<circle cx="568" cy="86" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="568" y="91.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">t</text>
+<circle cx="195" cy="56" r="4" stroke="#182e40" fill="#182e40" stroke-width="1.9"/>
+<circle cx="428" cy="56" r="4" stroke="#182e40" fill="#182e40" stroke-width="1.9"/>
+<circle cx="195" cy="118" r="4" stroke="#182e40" fill="#182e40" stroke-width="1.9"/>
+<circle cx="428" cy="118" r="4" stroke="#182e40" fill="#182e40" stroke-width="1.9"/>
+</g></svg>

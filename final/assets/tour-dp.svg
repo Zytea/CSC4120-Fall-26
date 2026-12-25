@@ -1,0 +1,71 @@
+<svg width="724" height="301" viewBox="0 0 724 301" xmlns="http://www.w3.org/2000/svg"><rect width="724" height="301" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="45" y="26.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">S</text>
+<text x="126" y="26.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">B</text>
+<text x="207" y="26.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">C</text>
+<text x="288" y="26.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">E</text>
+<text x="45" y="61.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">AB</text>
+<rect x="88.5" y="39" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="126" y="61.29" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<circle cx="207" cy="55" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<circle cx="288" cy="55" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<text x="45" y="97.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">AC</text>
+<circle cx="126" cy="91" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<rect x="169.5" y="75" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="207" y="97.27" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<circle cx="288" cy="91" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<text x="45" y="133.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">AE</text>
+<circle cx="126" cy="127" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<circle cx="207" cy="127" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<rect x="250.5" y="111" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="288" y="133.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">4</text>
+<text x="45" y="169.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">ABC</text>
+<rect x="88.5" y="147" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="126" y="169.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">5</text>
+<rect x="169.5" y="147" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="207" y="169.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">5</text>
+<circle cx="288" cy="163" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<text x="45" y="205.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">ABE</text>
+<rect x="88.5" y="183" width="75" height="32" rx="4" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="126" y="205.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">7</text>
+<circle cx="207" cy="199" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<rect x="250.5" y="183" width="75" height="32" rx="4" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="288" y="205.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<text x="45" y="241.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">ACE</text>
+<circle cx="126" cy="235" r="2" stroke="#dce5eb" fill="#dce5eb" stroke-width="1"/>
+<rect x="169.5" y="219" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="207" y="241.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">6</text>
+<rect x="250.5" y="219" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="288" y="241.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">4</text>
+<text x="45" y="277.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">ABCE</text>
+<rect x="88.5" y="255" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="126" y="277.27" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">7</text>
+<rect x="169.5" y="255" width="75" height="32" rx="4" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="207" y="277.27" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">7</text>
+<rect x="250.5" y="255" width="75" height="32" rx="4" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="288" y="277.27" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">7</text>
+<path d="M351 8 L351 293" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="535" y="34.29" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">End at C in the row ABCE</text>
+<rect x="362" y="66.5" width="66" height="33" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="395" y="89.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">via B</text>
+<rect x="446" y="66.5" width="44" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="468" y="89.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">7</text>
+<text x="508" y="89.28" font-size="18.75" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">+</text>
+<rect x="526" y="66.5" width="44" height="33" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="548" y="89.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<text x="588" y="89.28" font-size="18.75" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">=</text>
+<rect x="608" y="66.5" width="56" height="33" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="636" y="89.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">10</text>
+<rect x="362" y="133.5" width="66" height="33" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="395" y="156.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">via E</text>
+<rect x="446" y="133.5" width="44" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="468" y="156.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<text x="508" y="156.28" font-size="18.75" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">+</text>
+<rect x="526" y="133.5" width="44" height="33" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="548" y="156.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<text x="588" y="156.28" font-size="18.75" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">=</text>
+<rect x="608" y="133.5" width="56" height="33" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="636" y="156.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">7</text>
+<text x="535" y="210.28" font-size="18.75" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">Row ABE     +     final edge into C</text>
+<rect x="393.5" y="240" width="283" height="36" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="535" y="264.27" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">A – B – E – C     costs 7</text>
+</g></svg>

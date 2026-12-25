@@ -1,0 +1,20 @@
+<svg width="509" height="119" viewBox="0 0 509 119" xmlns="http://www.w3.org/2000/svg"><rect width="509" height="119" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M46 59 L150 59" fill="none" stroke="#526578" stroke-width="2.1"/>
+<path d="M150 59 L254 59" fill="none" stroke="#526578" stroke-width="2.1"/>
+<path d="M254 59 L358 59" fill="none" stroke="#526578" stroke-width="2.1"/>
+<path d="M358 59 L462 59" fill="none" stroke="#526578" stroke-width="2.1"/>
+<circle cx="46" cy="59" r="17" stroke="#182e40" fill="#ffffff" stroke-width="2"/>
+<text x="46" y="64.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<circle cx="150" cy="59" r="17" stroke="#195eac" fill="#e4efff" stroke-width="2"/>
+<text x="150" y="64.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2</text>
+<circle cx="254" cy="59" r="17" stroke="#182e40" fill="#ffffff" stroke-width="2"/>
+<text x="254" y="64.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<circle cx="358" cy="59" r="17" stroke="#0f7666" fill="#daf3ed" stroke-width="2"/>
+<text x="358" y="64.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">4</text>
+<circle cx="462" cy="59" r="17" stroke="#182e40" fill="#ffffff" stroke-width="2"/>
+<text x="462" y="64.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">5</text>
+<path d="M46 37 L46 30 L254 30 L254 37" fill="none" stroke="#195eac" stroke-width="1.6"/>
+<text x="150" y="20.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Pick 2, exclude 1 and 3</text>
+<path d="M254 81 L254 88 L462 88 L462 81" fill="none" stroke="#0f7666" stroke-width="1.6"/>
+<text x="358" y="108.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Pick 4, exclude 3 and 5</text>
+</g></svg>

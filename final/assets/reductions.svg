@@ -1,0 +1,59 @@
+<svg width="759" height="290" viewBox="0 0 759 290" xmlns="http://www.w3.org/2000/svg"><rect width="759" height="290" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M81 127 L111.5 127" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M110.5 130.44 L118.5 127 L110.5 123.56 L110.5 130.44" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M210.5 127 L270.93 64.74" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M272.7 67.85 L275.8 59.72 L267.76 63.06 L272.7 67.85" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M210.5 127 L296.12 177.91" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M293.51 180.36 L302.14 181.49 L297.02 174.44 L293.51 180.36" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M425.5 59 L459.8 31.05" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M461.2 34.35 L465.22 26.63 L456.85 29.02 L461.2 34.35" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M425.5 59 L448.29 81.39" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M445.17 83.15 L453.29 86.3 L449.99 78.24 L445.17 83.15" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M578 87 L619.5 87" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M618.5 90.44 L626.5 87 L618.5 83.56 L618.5 90.44" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M397 182 L464 182" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M463 185.44 L471 182 L463 178.56 L463 185.44" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M560 182 L629.5 182" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M628.5 185.44 L636.5 182 L628.5 178.56 L628.5 185.44" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M560 182 L617.99 140.65" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M619.17 144.03 L623.69 136.58 L615.18 138.43 L619.17 144.03" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M560 182 L614.61 223.18" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M611.74 225.33 L620.2 227.4 L615.89 219.83 L611.74 225.33" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M621 228 L567.91 258.97" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M567.04 255.49 L561.86 262.5 L570.51 261.44 L567.04 255.49" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M165 144 L165 227" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M161.56 226 L165 234 L168.44 226 L161.56 226" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M221 252 L255.5 252" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M254.5 255.44 L262.5 252 L254.5 248.56 L254.5 255.44" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<rect x="9" y="109" width="72" height="36" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="45" y="133.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">SAT</text>
+<rect x="119.5" y="109" width="91" height="36" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="165" y="133.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">3-SAT</text>
+<rect x="276.5" y="41" width="149" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="351" y="65.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Independent Set</text>
+<rect x="466" y="8" width="100" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="516" y="32.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Clique</text>
+<rect x="454" y="69" width="124" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="516" y="93.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Vertex Cover</text>
+<rect x="627.5" y="69" width="117" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="686" y="93.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Set Cover</text>
+<rect x="303" y="164" width="94" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="350" y="188.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3DM</text>
+<rect x="472" y="164" width="88" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="516" y="188.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">ZOE</text>
+<rect x="624.5" y="118" width="123" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="686" y="142.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Subset Sum</text>
+<rect x="637.5" y="164" width="97" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="686" y="188.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">ILP</text>
+<rect x="621" y="210" width="130" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="686" y="234.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Ham. Cycle</text>
+<rect x="471" y="245" width="90" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="516" y="269.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">TSP</text>
+<rect x="109" y="234" width="112" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="165" y="258.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3-Coloring</text>
+<rect x="263.5" y="234" width="181" height="36" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="354" y="258.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">k-Coloring  (k ≥ 3)</text>
+<text x="117" y="42.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Every problem in NP</text>
+<path d="M45 56 L45 100" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M41.56 99 L45 107 L48.44 99 L41.56 99" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+</g></svg>

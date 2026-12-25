@@ -1,0 +1,42 @@
+<svg width="690" height="189" viewBox="0 0 690 189" xmlns="http://www.w3.org/2000/svg"><rect width="690" height="189" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="6" y="7" width="250" height="172" rx="19" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="439" y="7" width="245" height="172" rx="19" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="130" y="29.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Fixed path P</text>
+<text x="562" y="29.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Unvisited cities U</text>
+<path d="M215 142 L97 135" fill="none" stroke="#195eac" stroke-width="2.75"/>
+<path d="M97 135 L43 90" fill="none" stroke="#195eac" stroke-width="2.75"/>
+<path d="M43 90 L93 51" fill="none" stroke="#195eac" stroke-width="2.75"/>
+<path d="M93 51 L215 53" fill="none" stroke="#195eac" stroke-width="2.75"/>
+<circle cx="215" cy="142" r="15" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="215" y="147.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">a</text>
+<circle cx="97" cy="135" r="7" stroke="#195eac" fill="#195eac" stroke-width="1.9"/>
+<text x="97" y="140.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="43" cy="90" r="7" stroke="#195eac" fill="#195eac" stroke-width="1.9"/>
+<text x="43" y="95.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="93" cy="51" r="7" stroke="#195eac" fill="#195eac" stroke-width="1.9"/>
+<text x="93" y="56.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<circle cx="215" cy="53" r="15" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="215" y="58.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">b</text>
+<path d="M478 53 L585 53" fill="none" stroke="#0f7666" stroke-width="2.75"/>
+<path d="M585 53 L641 95" fill="none" stroke="#0f7666" stroke-width="2.75"/>
+<path d="M641 95 L590 138" fill="none" stroke="#0f7666" stroke-width="2.75"/>
+<path d="M590 138 L478 142" fill="none" stroke="#0f7666" stroke-width="2.75"/>
+<circle cx="478" cy="53" r="15" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="478" y="58.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">u</text>
+<circle cx="585" cy="53" r="7" stroke="#0f7666" fill="#0f7666" stroke-width="1.9"/>
+<text x="585" y="58.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<circle cx="641" cy="95" r="7" stroke="#0f7666" fill="#0f7666" stroke-width="1.9"/>
+<text x="641" y="100.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<circle cx="590" cy="138" r="7" stroke="#0f7666" fill="#0f7666" stroke-width="1.9"/>
+<text x="590" y="143.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<circle cx="478" cy="142" r="15" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="478" y="147.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">v</text>
+<path d="M230 53 L454 53" fill="none" stroke="#9c5a04" stroke-width="2.6"/>
+<path d="M453 56.87 L462 53 L453 49.13 L453 56.87" fill="#9c5a04" stroke="#9c5a04" stroke-width="1"/>
+<path d="M463 142 L239 142" fill="none" stroke="#9c5a04" stroke-width="2.6"/>
+<path d="M240 138.13 L231 142 L240 145.87 L240 138.13" fill="#9c5a04" stroke="#9c5a04" stroke-width="1"/>
+<text x="347" y="37.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">leave b</text>
+<text x="347" y="167.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">return to a</text>
+<text x="547" y="100.53" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Path spans U</text>
+<text x="346" y="101.53" font-size="16.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">2 crossings</text>
+</g></svg>

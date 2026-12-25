@@ -1,0 +1,59 @@
+<svg width="661" height="154" viewBox="0 0 661 154" xmlns="http://www.w3.org/2000/svg"><rect width="661" height="154" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M37.03 69.57 L96.97 35.43" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M37.03 84.43 L96.97 118.57" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M123.03 35.43 L182.97 69.57" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M123.03 118.57 L182.97 84.43" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M110 43 L110 111" fill="none" stroke="#bc4228" stroke-width="3"/>
+<rect x="59.36" y="43.5" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="67" y="58.2" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<rect x="59.36" y="92.5" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="67" y="107.19" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<rect x="145.36" y="43.5" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="153" y="58.2" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<rect x="145.36" y="92.5" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="153" y="107.19" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<rect x="102.36" y="68" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="110" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">2</text>
+<circle cx="110" cy="28" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="110" y="33.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">u</text>
+<circle cx="110" cy="126" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="110" y="131.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<circle cx="24" cy="77" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="24" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">x</text>
+<circle cx="196" cy="77" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="196" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">y</text>
+<path d="M221 8 L221 146" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<path d="M286 17 L286 136" fill="none" stroke="#bc4228" stroke-width="1.7" stroke-dasharray="5 5"/>
+<path d="M373 17 L373 136" fill="none" stroke="#bc4228" stroke-width="1.7" stroke-dasharray="5 5"/>
+<rect x="290" y="17" width="79" height="119" rx="6" fill="#ffe8df" stroke="none" stroke-width="1"/>
+<path d="M267 77 L315 77" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M345 77 L394 77" fill="none" stroke="#526578" stroke-width="2"/>
+<rect x="283.36" y="68" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="291" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<rect x="361.86" y="68" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="369.5" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<circle cx="252" cy="77" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="252" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="330" cy="77" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="330" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="409" cy="77" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="409" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<path d="M441 8 L441 146" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<path d="M483 77 L510 77" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M538 77 L572 77" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M600 77 L626 77" fill="none" stroke="#195eac" stroke-width="3"/>
+<rect x="488.86" y="68" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="496.5" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="547.36" y="68" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="555" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<rect x="605.36" y="68" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="613" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2</text>
+<circle cx="469" cy="77" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="469" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="524" cy="77" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="524" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="586" cy="77" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="586" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<circle cx="640" cy="77" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="640" y="82.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+</g></svg>

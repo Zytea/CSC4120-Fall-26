@@ -1,0 +1,26 @@
+<svg width="600" height="142" viewBox="0 0 600 142" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="142" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="6" y="5" width="281" height="132" rx="11" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="296" y="5" width="298" height="132" rx="11" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="146" y="31.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Already extracted</text>
+<text x="445" y="31.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Still in the queue</text>
+<path d="M62 78 L180 78" fill="none" stroke="#195eac" stroke-width="2.8" stroke-dasharray="6 5"/>
+<path d="M179 81.87 L188 78 L179 74.13 L179 81.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M225 78 L353 78" fill="none" stroke="#7044a2" stroke-width="3"/>
+<path d="M352 81.87 L361 78 L352 74.13 L352 81.87" fill="#7044a2" stroke="#7044a2" stroke-width="1"/>
+<path d="M398 78 L524 78" fill="none" stroke="#0f7666" stroke-width="2.8" stroke-dasharray="6 5"/>
+<path d="M523 81.87 L532 78 L523 74.13 L523 81.87" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="243" y="36" width="96" height="24" rx="5" fill="#f1e8ff" stroke="none" stroke-width="1.6"/>
+<text x="291" y="53.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#7044a2">w(xy) ≥ b</text>
+<circle cx="44" cy="78" r="17" stroke="#195eac" fill="#ffffff" stroke-width="2.2"/>
+<text x="44" y="84.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">s</text>
+<circle cx="207" cy="78" r="17" stroke="#195eac" fill="#ffffff" stroke-width="2.2"/>
+<text x="207" y="84.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">x</text>
+<circle cx="380" cy="78" r="17" stroke="#0f7666" fill="#ffffff" stroke-width="2.2"/>
+<text x="380" y="84.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">y</text>
+<circle cx="551" cy="78" r="17" stroke="#bc4228" fill="#ffffff" stroke-width="2.2"/>
+<text x="551" y="84.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">u</text>
+<text x="207" y="123.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">D[x] ≥ b</text>
+<text x="380" y="123.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">D[y] ≥ b</text>
+<text x="551" y="123.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">D[u] &lt; b</text>
+<text x="292" y="106.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#7044a2" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">first exit</text>
+</g></svg>

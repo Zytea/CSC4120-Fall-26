@@ -1,0 +1,23 @@
+<svg width="747" height="164" viewBox="0 0 747 164" xmlns="http://www.w3.org/2000/svg"><rect width="747" height="164" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="62" width="300" height="76" rx="6" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<text x="166" y="39.46" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Vertex u</text>
+<path d="M58 100 L274 100" fill="none" stroke="#526578" stroke-width="2.4"/>
+<circle cx="58" cy="100" r="20" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="58" y="106.44" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">in</text>
+<circle cx="166" cy="100" r="20" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="166" y="106.44" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">mid</text>
+<circle cx="274" cy="100" r="20" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="274" y="106.44" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">out</text>
+<rect x="429" y="62" width="300" height="76" rx="6" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<text x="579" y="39.46" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Vertex v</text>
+<path d="M471 100 L687 100" fill="none" stroke="#526578" stroke-width="2.4"/>
+<circle cx="471" cy="100" r="20" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="471" y="106.44" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">in</text>
+<circle cx="579" cy="100" r="20" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="579" y="106.44" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">mid</text>
+<circle cx="687" cy="100" r="20" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="687" y="106.44" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">out</text>
+<path d="M295 100 L450 100" fill="none" stroke="#bc4228" stroke-width="3"/>
+<text x="373" y="82.45" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Added edge</text>
+<text x="373" y="45.46" font-size="20.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Arc u → v</text>
+</g></svg>

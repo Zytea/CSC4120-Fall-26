@@ -1,0 +1,44 @@
+<svg width="606" height="225" viewBox="0 0 606 225" xmlns="http://www.w3.org/2000/svg"><rect width="606" height="225" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="129" y="101" width="68" height="32" rx="5" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<rect x="205" y="101" width="68" height="32" rx="5" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<rect x="281" y="101" width="68" height="32" rx="5" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<rect x="357" y="101" width="68" height="32" rx="5" fill="#e4efff" stroke="none" stroke-width="1"/>
+<text x="10" y="23.7" font-size="17" font-weight="650" font-style="normal" text-anchor="start" fill="#182e40">Day j</text>
+<text x="10" y="56.7" font-size="17" font-weight="650" font-style="normal" text-anchor="start" fill="#182e40">Price</text>
+<text x="10" y="89.69" font-size="17" font-weight="650" font-style="normal" text-anchor="start" fill="#182e40">DP[1, j]</text>
+<text x="10" y="122.69" font-size="17" font-weight="650" font-style="normal" text-anchor="start" fill="#182e40">After buying</text>
+<path d="M4 33 L602 33" fill="none" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="163" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">0</text>
+<text x="163" y="57.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">10</text>
+<text x="163" y="90.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0</text>
+<text x="163" y="123.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#0f7666">−10</text>
+<text x="239" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<text x="239" y="57.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">22</text>
+<text x="239" y="90.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">12</text>
+<text x="239" y="123.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#0f7666">−10</text>
+<text x="315" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">2</text>
+<text x="315" y="57.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#0f7666">5</text>
+<text x="315" y="90.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#0f7666">12</text>
+<text x="315" y="123.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">7</text>
+<text x="391" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<text x="391" y="57.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#195eac">75</text>
+<text x="391" y="90.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#195eac">70</text>
+<text x="391" y="123.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">−5</text>
+<text x="467" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">4</text>
+<text x="467" y="57.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">65</text>
+<text x="467" y="90.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">70</text>
+<text x="467" y="123.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<text x="543" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">5</text>
+<text x="543" y="57.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">80</text>
+<text x="543" y="90.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">75</text>
+<text x="543" y="123.03" font-size="18" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">−5</text>
+<path d="M130 137 L130 145 L348 145 L348 137" fill="none" stroke="#0f7666" stroke-width="2.2"/>
+<path d="M391 136 L391 172" fill="none" stroke="#195eac" stroke-width="2"/>
+<path d="M387.13 171 L391 180 L394.87 171 L387.13 171" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="239" y="171.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">B₃ = max(−10, −10, 7) = 7</text>
+<text x="406" y="164.36" font-size="16" font-weight="650" font-style="normal" text-anchor="start" fill="#195eac">Next buy date</text>
+<path d="M239 180 L239 183" fill="none" stroke="#0f7666" stroke-width="2"/>
+<path d="M235.99 182 L239 189 L242.01 182 L235.99 182" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="155" y="191" width="262" height="30" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="286" y="212.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">B₄ = max(7, −5) = 7</text>
+</g></svg>

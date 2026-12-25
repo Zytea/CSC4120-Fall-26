@@ -1,0 +1,38 @@
+<svg width="746" height="242" viewBox="0 0 746 242" xmlns="http://www.w3.org/2000/svg"><rect width="746" height="242" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 43 L184 82" fill="none" stroke="#0f7666" stroke-width="2.4"/>
+<rect x="256.6" y="54" width="40.8" height="17" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="277" y="68.95" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Skip</text>
+<path d="M370 43 L556 82" fill="none" stroke="#526578" stroke-width="1.6"/>
+<rect x="424.55" y="51" width="76.9" height="23" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="463" y="68.95" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Take +9</text>
+<path d="M184 123 L89 162" fill="none" stroke="#526578" stroke-width="1.6"/>
+<rect x="116.1" y="134" width="40.8" height="17" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="136.5" y="148.95" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Skip</text>
+<path d="M184 123 L274 162" fill="none" stroke="#0f7666" stroke-width="2.4"/>
+<rect x="191.2" y="134" width="75.6" height="17" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="229" y="148.95" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Take +16</text>
+<path d="M556 123 L463 162" fill="none" stroke="#526578" stroke-width="1.6"/>
+<rect x="489.1" y="134" width="40.8" height="17" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="509.5" y="148.95" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Skip</text>
+<path d="M556 123 L649 162" fill="none" stroke="#526578" stroke-width="1.6"/>
+<rect x="564.7" y="134" width="75.6" height="17" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="602.5" y="148.95" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Take +16</text>
+<rect x="293.5" y="7.5" width="153" height="35" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="370" y="31.46" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">DP[4, 10] = 46</text>
+<rect x="107.5" y="87.5" width="153" height="35" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="184" y="111.44" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">DP[3, 10] = 46</text>
+<rect x="479.5" y="87.5" width="153" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="556" y="111.44" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">DP[3, 8] = 30</text>
+<rect x="12.5" y="167.5" width="153" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="89" y="191.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">DP[2, 10] = 44</text>
+<rect x="197.5" y="167.5" width="153" height="35" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="274" y="191.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">DP[2, 6] = 30</text>
+<rect x="386.5" y="167.5" width="153" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="463" y="191.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">DP[2, 8] = 30</text>
+<rect x="572.5" y="167.5" width="153" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="649" y="191.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">DP[2, 4] = 14</text>
+<text x="89" y="228.45" font-size="19.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">max(30, 14 + 30)</text>
+<text x="274" y="228.45" font-size="19.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#0f7666">max(30, 14 + 0)</text>
+<text x="463" y="228.45" font-size="19.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">max(30, 14 + 0)</text>
+<text x="649" y="228.45" font-size="19.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">max(0, 14 + 0)</text>
+</g></svg>

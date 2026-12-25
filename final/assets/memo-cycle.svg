@@ -1,0 +1,16 @@
+<svg width="521" height="123" viewBox="0 0 521 123" xmlns="http://www.w3.org/2000/svg"><rect width="521" height="123" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M103 60 L178 60" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M177 63.87 L186 60 L177 56.13 L177 63.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M264 40 Q345 12 408.61 36.74" fill="none" stroke="#195eac" stroke-width="2.1"/>
+<path d="M406.28 39.98 L416.07 39.64 L409.08 32.77 L406.28 39.98" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M417 81 Q345 107 272.57 83.75" fill="none" stroke="#bc4228" stroke-width="2.1"/>
+<path d="M274.7 80.37 L264.95 81.31 L272.34 87.74 L274.7 80.37" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<rect x="10" y="40.5" width="92" height="39" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="56" y="65.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(0, S)</text>
+<rect x="188" y="40.5" width="92" height="39" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="234" y="65.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(1, S)</text>
+<rect x="394.5" y="40.5" width="113" height="39" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="451" y="65.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(0, S − x₁)</text>
+<text x="344" y="16.02" font-size="15" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Subtract x₁</text>
+<text x="344" y="115.03" font-size="15" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Reset to S</text>
+</g></svg>

@@ -1,0 +1,14 @@
+<svg width="705" height="137" viewBox="0 0 705 137" xmlns="http://www.w3.org/2000/svg"><rect width="705" height="137" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M476 10 L476 87" fill="none" stroke="#bc4228" stroke-width="2.0" stroke-dasharray="5 4"/>
+<text x="512" y="21.7" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Limit S</text>
+<rect x="20" y="40" width="358" height="40" rx="6" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="380" y="40" width="96" height="40" rx="3" fill="#fff1c7" stroke="none" stroke-width="1"/>
+<rect x="478" y="40" width="203" height="40" rx="3" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<text x="196" y="66.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">All of L</text>
+<text x="427" y="65.69" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">Part of k</text>
+<text x="578" y="65.69" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Unused part of k</text>
+<path d="M20 89 L20 95 L378 95 L378 89" fill="none" stroke="#195eac" stroke-width="1.6"/>
+<text x="199" y="120.69" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Size s(L)</text>
+<path d="M381 89 L381 95 L681 95 L681 89" fill="none" stroke="#9c5a04" stroke-width="1.6"/>
+<text x="531" y="120.69" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">Size of the first skipped item</text>
+</g></svg>

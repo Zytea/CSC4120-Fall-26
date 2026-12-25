@@ -1,0 +1,32 @@
+<svg width="568" height="201" viewBox="0 0 568 201" xmlns="http://www.w3.org/2000/svg"><rect width="568" height="201" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="145" y="20.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Original tree T</text>
+<text x="414" y="20.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Reduced tree T′</text>
+<path d="M60 105 L538 105" fill="none" stroke="#94a6b6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="27" y="110.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">d</text>
+<path d="M60 168 L294 168" fill="none" stroke="#94a6b6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="27" y="173.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">d + 1</text>
+<path d="M129 52 L84 105" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M129 52 L181 105" fill="none" stroke="#526578" stroke-width="1.8"/>
+<circle cx="129" cy="52" r="9" stroke="#526578" fill="#ffffff" stroke-width="1.8"/>
+<circle cx="84" cy="105" r="17" stroke="#526578" fill="#ffffff" stroke-width="1.8"/>
+<text x="84" y="109" fill="#182e40" font-size="19" font-family="Cambria Math, Cambria, serif"><tspan font-style="italic">f</tspan><tspan font-size="14.8" dy="4">3</tspan><tspan dy="-4"> </tspan></text>
+<path d="M181 105 L127 168" fill="none" stroke="#0f7666" stroke-width="2.7"/>
+<circle cx="127" cy="168" r="20" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="127" y="172" fill="#0f7666" font-size="19" font-family="Cambria Math, Cambria, serif"><tspan font-style="italic">f</tspan><tspan font-size="14.8" dy="4">1</tspan><tspan dy="-4"> </tspan></text>
+<path d="M181 105 L214 168" fill="none" stroke="#0f7666" stroke-width="2.7"/>
+<circle cx="214" cy="168" r="20" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="214" y="172" fill="#0f7666" font-size="19" font-family="Cambria Math, Cambria, serif"><tspan font-style="italic">f</tspan><tspan font-size="14.8" dy="4">2</tspan><tspan dy="-4"> </tspan></text>
+<circle cx="181" cy="105" r="9" stroke="#0f7666" fill="#daf3ed" stroke-width="2.2"/>
+<path d="M385 52 L340 105" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M385 52 L437 105" fill="none" stroke="#526578" stroke-width="1.8"/>
+<circle cx="385" cy="52" r="9" stroke="#526578" fill="#ffffff" stroke-width="1.8"/>
+<circle cx="340" cy="105" r="17" stroke="#526578" fill="#ffffff" stroke-width="1.8"/>
+<text x="340" y="109" fill="#182e40" font-size="19" font-family="Cambria Math, Cambria, serif"><tspan font-style="italic">f</tspan><tspan font-size="14.8" dy="4">3</tspan><tspan dy="-4"> </tspan></text>
+<rect x="390" y="85" width="94" height="40" rx="16" fill="#daf3ed" stroke="#0f7666" stroke-width="1.9"/>
+<text x="437" y="109" fill="#0f7666" font-size="19" font-family="Cambria Math, Cambria, serif"><tspan font-style="italic">f</tspan><tspan font-size="14.8" dy="4">1</tspan><tspan dy="-4"> </tspan>+<tspan font-style="italic">f</tspan><tspan font-size="14.8" dy="4">2</tspan><tspan dy="-4"> </tspan></text>
+<text x="431" y="173.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Pair moves up 1 level</text>
+<rect x="210" y="97" width="104" height="17" rx="6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<path d="M222 105 L296 105" fill="none" stroke="#195eac" stroke-width="2.4"/>
+<path d="M295 109.3 L305 105 L295 100.7 L295 109.3" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="264" y="90.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Contract</text>
+</g></svg>

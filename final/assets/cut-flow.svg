@@ -1,0 +1,66 @@
+<svg width="664" height="205" viewBox="0 0 664 205" xmlns="http://www.w3.org/2000/svg"><rect width="664" height="205" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="166" y="22.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A = {s, a}</text>
+<rect x="15" y="38" width="88" height="161" rx="15" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="229" y="38" width="88" height="161" rx="15" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<path d="M75 68 L247 68" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M246 71.87 L255 68 L246 64.13 L246 71.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M75 171 L247 171" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M246 174.87 L255 171 L246 167.13 L246 174.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M59 84 L59 146" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M55.13 145 L59 154 L62.87 145 L55.13 145" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M257.6 74.97 L81.51 160.12" fill="none" stroke="#bc4228" stroke-width="3"/>
+<path d="M80.72 156.2 L74.3 163.6 L84.09 163.17 L80.72 156.2" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<path d="M272 84 L272 146" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M268.13 145 L272 154 L275.87 145 L268.13 145" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="147.71" y="58.5" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="165.5" y="73.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3/3</text>
+<rect x="147.71" y="161.5" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="165.5" y="176.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2/2</text>
+<rect x="41.21" y="107.94" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="59" y="123.21" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1/1</text>
+<rect x="147.71" y="110" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="165.5" y="125.27" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">1/1</text>
+<rect x="254.21" y="107.94" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="272" y="123.21" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2/2</text>
+<circle cx="59" cy="68" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="59" y="73.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">s</text>
+<circle cx="59" cy="171" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="59" y="176.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="272" cy="68" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="272" y="73.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="272" cy="171" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="272" y="176.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">t</text>
+<text x="498" y="22.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A = {s}</text>
+<path d="M332 8 L332 197" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<rect x="347" y="38" width="88" height="64" rx="15" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="347" y="138" width="88" height="61" rx="15" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<rect x="561" y="38" width="88" height="161" rx="15" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<path d="M407 68 L579 68" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M578 71.87 L587 68 L578 64.13 L578 71.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M407 171 L579 171" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M578 174.87 L587 171 L578 167.13 L578 174.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M391 84 L391 146" fill="none" stroke="#195eac" stroke-width="3"/>
+<path d="M387.13 145 L391 154 L394.87 145 L387.13 145" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M589.6 74.97 L413.51 160.12" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M412.72 156.2 L406.3 163.6 L416.09 163.17 L412.72 156.2" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M604 84 L604 146" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M600.13 145 L604 154 L607.87 145 L600.13 145" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="479.71" y="58.5" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="497.5" y="73.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3/3</text>
+<rect x="479.71" y="161.5" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="497.5" y="176.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2/2</text>
+<rect x="373.21" y="107.94" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="391" y="123.21" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1/1</text>
+<rect x="479.71" y="110" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="497.5" y="125.27" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1/1</text>
+<rect x="586.21" y="107.94" width="35.58" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="604" y="123.21" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2/2</text>
+<circle cx="391" cy="68" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="391" y="73.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">s</text>
+<circle cx="391" cy="171" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="391" y="176.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="604" cy="68" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="604" y="73.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="604" cy="171" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="604" y="176.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">t</text>
+</g></svg>

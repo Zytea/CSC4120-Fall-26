@@ -1,0 +1,55 @@
+<svg width="690" height="176" viewBox="0 0 690 176" xmlns="http://www.w3.org/2000/svg"><rect width="690" height="176" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M345 8 L345 168" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="172" y="20.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Kruskal</text>
+<rect x="9" y="31" width="144" height="112" rx="20" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="191" y="31" width="144" height="112" rx="20" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<path d="M172 30 L172 143" fill="none" stroke="#bc4228" stroke-width="1.7" stroke-dasharray="5 5"/>
+<path d="M121 62 L37 96" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M37 96 L114 119" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M222 62 L296 84" fill="none" stroke="#182e40" stroke-width="2.9"/>
+<path d="M121 62 L222 62" fill="none" stroke="#0f7666" stroke-width="3.6"/>
+<path d="M114 119 L241 119" fill="none" stroke="#526578" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="121" cy="62" r="14" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="121" y="67.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">u</text>
+<circle cx="222" cy="62" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="222" y="67.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<circle cx="37" cy="96" r="5" stroke="#195eac" fill="#ffffff" stroke-width="2"/>
+<circle cx="114" cy="119" r="5" stroke="#195eac" fill="#ffffff" stroke-width="2"/>
+<circle cx="296" cy="84" r="5" stroke="#182e40" fill="#ffffff" stroke-width="2"/>
+<circle cx="241" cy="119" r="5" stroke="#182e40" fill="#ffffff" stroke-width="2"/>
+<text x="58" y="58.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Cᵤ</text>
+<text x="290" y="57.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">V ∖ Cᵤ</text>
+<rect x="152.5" y="50.5" width="39" height="23" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="172" y="67.53" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">uv</text>
+<rect x="156.5" y="108" width="31" height="22" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="172" y="124.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">e′</text>
+<text x="172" y="165.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Scan uv before e′</text>
+<text x="517" y="20.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Prim</text>
+<rect x="354" y="31" width="144" height="112" rx="20" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="536" y="31" width="144" height="112" rx="20" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<path d="M517 30 L517 143" fill="none" stroke="#bc4228" stroke-width="1.7" stroke-dasharray="5 5"/>
+<path d="M466 62 L382 96" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M382 96 L459 119" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M567 62 L641 84" fill="none" stroke="#526578" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M641 84 L586 119" fill="none" stroke="#526578" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M466 62 L567 62" fill="none" stroke="#0f7666" stroke-width="3.6"/>
+<path d="M459 119 L586 119" fill="none" stroke="#526578" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="466" cy="62" r="14" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="466" y="67.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">u</text>
+<circle cx="567" cy="62" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="567" y="67.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<circle cx="382" cy="96" r="14" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="382" y="101.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">s</text>
+<circle cx="459" cy="119" r="14" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="459" y="124.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">y</text>
+<circle cx="641" cy="84" r="5" stroke="#182e40" fill="#ffffff" stroke-width="2"/>
+<circle cx="586" cy="119" r="14" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="586" y="124.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">x</text>
+<text x="403" y="58.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">S</text>
+<text x="635" y="57.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Q</text>
+<rect x="497.5" y="50.5" width="39" height="23" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="517" y="67.53" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">uv</text>
+<rect x="485" y="108" width="64" height="22" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="517" y="124.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">e′ = yx</text>
+<text x="517" y="165.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">key[v] ≤ key[x] ≤ w(e′)</text>
+</g></svg>

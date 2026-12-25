@@ -1,0 +1,28 @@
+<svg width="617" height="129" viewBox="0 0 617 129" xmlns="http://www.w3.org/2000/svg"><rect width="617" height="129" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="9" y="26.36" font-size="16" font-weight="650" font-style="normal" text-anchor="start" fill="#526578">M1</text>
+<rect x="56" y="4.5" width="81" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="96.5" y="26.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="141" y="4.5" width="90" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="186" y="26.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="235" y="4.5" width="75" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="272.5" y="26.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<text x="9" y="69.36" font-size="16" font-weight="650" font-style="normal" text-anchor="start" fill="#526578">M2</text>
+<rect x="56" y="47.5" width="68" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="90" y="69.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="128" y="47.5" width="102" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="179" y="69.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="234" y="47.5" width="146" height="33" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="307" y="69.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">job j</text>
+<text x="9" y="112.36" font-size="16" font-weight="650" font-style="normal" text-anchor="start" fill="#526578">M3</text>
+<rect x="56" y="90.5" width="94" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="103" y="112.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="154" y="90.5" width="127" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="217.5" y="112.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="285" y="90.5" width="72" height="33" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="321" y="112.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<path d="M231 3 L231 124" fill="none" stroke="#195eac" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="500" y="60.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Least load</text>
+<text x="500" y="85.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">before job j</text>
+<path d="M407 95 L242.9 69.24" fill="none" stroke="#195eac" stroke-width="1.6"/>
+<path d="M244.42 66 L235.99 68.16 L243.36 72.79 L244.42 66" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+</g></svg>

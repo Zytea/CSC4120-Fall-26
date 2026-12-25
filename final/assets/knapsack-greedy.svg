@@ -1,0 +1,35 @@
+<svg width="713" height="219" viewBox="0 0 713 219" xmlns="http://www.w3.org/2000/svg"><rect width="713" height="219" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="82" y="25.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">First choice</text>
+<text x="381" y="25.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Space used out of 9</text>
+<text x="656" y="25.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Value</text>
+<text x="83" y="64.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Highest value</text>
+<rect x="170" y="40" width="432" height="36" rx="6" fill="#ffffff" stroke="#b6c4cf" stroke-width="1.5"/>
+<rect x="172" y="42" width="284" height="32" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="314" y="64.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">(6, 16)</text>
+<rect x="460" y="42" width="92" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="506" y="64.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(2, 7)</text>
+<text x="656" y="64.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">23</text>
+<text x="83" y="108.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Smallest size</text>
+<rect x="170" y="84" width="432" height="36" rx="6" fill="#ffffff" stroke="#b6c4cf" stroke-width="1.5"/>
+<rect x="172" y="86" width="92" height="32" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="218" y="108.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">(2, 7)</text>
+<rect x="268" y="86" width="140" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="338" y="108.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(3, 4)</text>
+<rect x="412" y="86" width="188" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="506" y="108.19" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(4, 11)</text>
+<text x="656" y="108.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">22</text>
+<text x="83" y="152.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Highest ratio</text>
+<rect x="170" y="128" width="432" height="36" rx="6" fill="#ffffff" stroke="#b6c4cf" stroke-width="1.5"/>
+<rect x="172" y="130" width="92" height="32" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="218" y="152.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">(2, 7)</text>
+<rect x="268" y="130" width="236" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="386" y="152.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">(5, 14)</text>
+<text x="656" y="152.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">21</text>
+<text x="83" y="196.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Best pair</text>
+<rect x="170" y="172" width="432" height="36" rx="6" fill="#ffffff" stroke="#b6c4cf" stroke-width="1.5"/>
+<rect x="172" y="174" width="236" height="32" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="290" y="196.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">(5, 14)</text>
+<rect x="412" y="174" width="188" height="32" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="506" y="196.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">(4, 11)</text>
+<text x="656" y="196.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">25</text>
+</g></svg>

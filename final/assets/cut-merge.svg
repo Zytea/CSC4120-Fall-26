@@ -1,0 +1,33 @@
+<svg width="609" height="129" viewBox="0 0 609 129" xmlns="http://www.w3.org/2000/svg"><rect width="609" height="129" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="146" y="21.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">First cut</text>
+<text x="459" y="21.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Last adjacent merge</text>
+<path d="M303 8 L303 121" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<rect x="14" y="28" width="269" height="28" rx="4" fill="#edf3f8" stroke="#526578" stroke-width="1.5"/>
+<text x="30" y="47.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">i</text>
+<text x="268" y="47.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">j</text>
+<text x="148" y="47.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">cost   cⱼ − cᵢ</text>
+<rect x="14" y="90" width="109" height="28" rx="4" fill="#e4efff" stroke="#195eac" stroke-width="1.5"/>
+<rect x="141" y="90" width="142" height="28" rx="4" fill="#daf3ed" stroke="#0f7666" stroke-width="1.5"/>
+<text x="30" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">i</text>
+<text x="107" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">k</text>
+<text x="157" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">k</text>
+<text x="268" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">j</text>
+<path d="M83 56 L73.39 79.66" fill="none" stroke="#195eac" stroke-width="2.2"/>
+<path d="M70.18 77.28 L70.38 87.07 L77.35 80.19 L70.18 77.28" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M205 56 L212.32 79.41" fill="none" stroke="#0f7666" stroke-width="2.2"/>
+<path d="M208.32 79.61 L214.7 87.05 L215.71 77.3 L208.32 79.61" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<rect x="320" y="90" width="269" height="28" rx="4" fill="#edf3f8" stroke="#526578" stroke-width="1.5"/>
+<text x="336" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">i</text>
+<text x="574" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">j</text>
+<text x="454" y="109.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">cost   cⱼ − cᵢ</text>
+<rect x="320" y="28" width="109" height="28" rx="4" fill="#e4efff" stroke="#195eac" stroke-width="1.5"/>
+<rect x="447" y="28" width="142" height="28" rx="4" fill="#daf3ed" stroke="#0f7666" stroke-width="1.5"/>
+<text x="336" y="47.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">i</text>
+<text x="413" y="47.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">k</text>
+<text x="463" y="47.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">k</text>
+<text x="574" y="47.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">j</text>
+<path d="M376 58 L385.61 81.66" fill="none" stroke="#195eac" stroke-width="2.2"/>
+<path d="M381.65 82.19 L388.62 89.07 L388.82 79.28 L381.65 82.19" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M521 58 L513.68 81.41" fill="none" stroke="#0f7666" stroke-width="2.2"/>
+<path d="M510.29 79.3 L511.3 89.05 L517.68 81.61 L510.29 79.3" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+</g></svg>

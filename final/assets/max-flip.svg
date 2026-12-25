@@ -1,0 +1,38 @@
+<svg width="664" height="145" viewBox="0 0 664 145" xmlns="http://www.w3.org/2000/svg"><rect width="664" height="145" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="166" y="19.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Before the flip</text>
+<rect x="6" y="35" width="153" height="102" rx="8" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="174" y="35" width="153" height="102" rx="8" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<path d="M166 34 L166 138" fill="none" stroke="#526578" stroke-width="1.45" stroke-dasharray="4 5"/>
+<path d="M117 86 L40 55" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="40" cy="55" r="6.3" stroke="#526578" fill="#ffffff" stroke-width="2.1"/>
+<path d="M117 86 L40 86" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="40" cy="86" r="6.3" stroke="#526578" fill="#ffffff" stroke-width="2.1"/>
+<path d="M117 86 L40 117" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="40" cy="117" r="6.3" stroke="#526578" fill="#ffffff" stroke-width="2.1"/>
+<text x="78.5" y="92.7" font-size="20" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">sᵥ</text>
+<path d="M117 86 L292 55" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<circle cx="292" cy="55" r="6.3" stroke="#bc4228" fill="#ffffff" stroke-width="2.1"/>
+<path d="M117 86 L292 117" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<circle cx="292" cy="117" r="6.3" stroke="#bc4228" fill="#ffffff" stroke-width="2.1"/>
+<text x="204.5" y="92.7" font-size="20" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">cᵥ</text>
+<circle cx="117" cy="86" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="117" y="91.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<text x="499" y="19.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">After the flip</text>
+<rect x="339" y="35" width="153" height="102" rx="8" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="507" y="35" width="153" height="102" rx="8" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<path d="M499 34 L499 138" fill="none" stroke="#526578" stroke-width="1.45" stroke-dasharray="4 5"/>
+<path d="M548 86 L373 55" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<circle cx="373" cy="55" r="6.3" stroke="#bc4228" fill="#ffffff" stroke-width="2.1"/>
+<path d="M548 86 L373 86" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<circle cx="373" cy="86" r="6.3" stroke="#bc4228" fill="#ffffff" stroke-width="2.1"/>
+<path d="M548 86 L373 117" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<circle cx="373" cy="117" r="6.3" stroke="#bc4228" fill="#ffffff" stroke-width="2.1"/>
+<text x="460.5" y="92.7" font-size="20" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">sᵥ</text>
+<path d="M548 86 L625 55" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="625" cy="55" r="6.3" stroke="#526578" fill="#ffffff" stroke-width="2.1"/>
+<path d="M548 86 L625 117" fill="none" stroke="#526578" stroke-width="1.9"/>
+<circle cx="625" cy="117" r="6.3" stroke="#526578" fill="#ffffff" stroke-width="2.1"/>
+<text x="586.5" y="92.7" font-size="20" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">cᵥ</text>
+<circle cx="548" cy="86" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="548" y="91.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+</g></svg>

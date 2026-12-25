@@ -1,0 +1,17 @@
+<svg width="221" height="132" viewBox="0 0 221 132" xmlns="http://www.w3.org/2000/svg"><rect width="221" height="132" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M37.8 93.59 L99.2 34.41" fill="none" stroke="#0f7666" stroke-width="3"/>
+<path d="M120.8 34.41 L182.2 93.59" fill="none" stroke="#0f7666" stroke-width="3"/>
+<path d="M42 104 L178 104" fill="none" stroke="#526578" stroke-width="2"/>
+<rect x="60.86" y="55" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="68.5" y="69.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">1</text>
+<rect x="143.86" y="55" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="151.5" y="69.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">2</text>
+<rect x="102.36" y="95" width="15.28" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="110" y="109.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<circle cx="27" cy="104" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="27" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="110" cy="24" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="110" y="29.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<circle cx="193" cy="104" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="193" y="109.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+</g></svg>

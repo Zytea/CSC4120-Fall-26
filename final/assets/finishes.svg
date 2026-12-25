@@ -1,0 +1,23 @@
+<svg width="669" height="155" viewBox="0 0 669 155" xmlns="http://www.w3.org/2000/svg"><rect width="669" height="155" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="10" y="56.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="start" fill="#195eac">Greedy</text>
+<text x="10" y="114.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="start" fill="#0f7666">Optimum</text>
+<path d="M213 26 L213 128" fill="none" stroke="#195eac" stroke-width="1.4" stroke-dasharray="5 5"/>
+<path d="M270 85 L270 129" fill="none" stroke="#0f7666" stroke-width="1.4" stroke-dasharray="5 5"/>
+<path d="M336 26 L336 146" fill="none" stroke="#526578" stroke-width="1.4" stroke-dasharray="5 5"/>
+<rect x="104" y="36" width="109" height="29" rx="6" fill="#e4efff" stroke="#195eac" stroke-width="1.6"/>
+<text x="158" y="57.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">gᵢ</text>
+<rect x="125" y="94" width="145" height="29" rx="6" fill="#daf3ed" stroke="#0f7666" stroke-width="1.6"/>
+<text x="198" y="115.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">oᵢ</text>
+<rect x="336" y="94" width="213" height="29" rx="6" fill="#daf3ed" stroke="#0f7666" stroke-width="1.6"/>
+<text x="442" y="114.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">next in the optimum</text>
+<rect x="236" y="36" width="229" height="29" rx="6" fill="#e4efff" stroke="#195eac" stroke-width="1.6"/>
+<text x="350" y="56.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">earliest available finish</text>
+<text x="213" y="20.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">finish of gᵢ</text>
+<text x="336" y="20.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">available start</text>
+<text x="258" y="146.77" font-size="17.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">finish of oᵢ</text>
+<path d="M465 67 L465 81" fill="none" stroke="#195eac" stroke-width="1.4"/>
+<path d="M549 78 L549 94" fill="none" stroke="#0f7666" stroke-width="1.4"/>
+<path d="M548 80 L473 80" fill="none" stroke="#195eac" stroke-width="1.6"/>
+<path d="M474 76.99 L467 80 L474 83.01 L474 76.99" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="557" y="85.78" font-size="17.25" font-weight="650" font-style="normal" text-anchor="start" fill="#195eac">no later</text>
+</g></svg>

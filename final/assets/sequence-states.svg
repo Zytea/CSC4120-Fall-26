@@ -1,0 +1,117 @@
+<svg width="664" height="402" viewBox="0 0 664 402" xmlns="http://www.w3.org/2000/svg"><rect width="664" height="402" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M332 1 L332 397" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<path d="M10 152 L654 152" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<path d="M10 268 L654 268" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<rect x="12" y="1" width="308" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="166" y="23.7" font-size="20" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1 index</text>
+<rect x="344" y="1" width="308" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="498" y="23.7" font-size="20" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2 indices</text>
+<text x="166" y="60.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Last piece starts at 6</text>
+<rect x="24" y="76" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="40" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="60" y="76" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="76" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2</text>
+<rect x="96" y="76" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="112" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<rect x="132" y="76" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="148" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">4</text>
+<rect x="168" y="76" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="184" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<rect x="204" y="76" width="32" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="220" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">6</text>
+<rect x="240" y="76" width="32" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="256" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">7</text>
+<rect x="276" y="76" width="32" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="292" y="96.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">8</text>
+<path d="M202 71 L202 110" fill="none" stroke="#182e40" stroke-width="1.4" stroke-dasharray="3.2 3.5"/>
+<text x="88" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[5]</text>
+<text x="145" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">+</text>
+<text x="220" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">cost(6, 8)</text>
+<text x="498" y="60.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Split the matrices after 3</text>
+<rect x="379.5" y="75" width="52" height="30" rx="6" fill="#e4efff" stroke="none" stroke-width="1"/>
+<text x="405.5" y="95.5" fill="#195eac" font-size="19" font-weight="650">A<tspan dy="4" font-size="14.6">2</tspan></text>
+<rect x="438.5" y="75" width="52" height="30" rx="6" fill="#e4efff" stroke="none" stroke-width="1"/>
+<text x="464.5" y="95.5" fill="#195eac" font-size="19" font-weight="650">A<tspan dy="4" font-size="14.6">3</tspan></text>
+<rect x="505.5" y="75" width="52" height="30" rx="6" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="531.5" y="95.5" fill="#0f7666" font-size="19" font-weight="650">A<tspan dy="4" font-size="14.6">4</tspan></text>
+<rect x="564.5" y="75" width="52" height="30" rx="6" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="590.5" y="95.5" fill="#0f7666" font-size="19" font-weight="650">A<tspan dy="4" font-size="14.6">5</tspan></text>
+<path d="M498 70 L498 111" fill="none" stroke="#182e40" stroke-width="1.4" stroke-dasharray="3.2 3.5"/>
+<text x="399" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[2, 3]</text>
+<text x="453" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">+</text>
+<text x="503" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">DP[4, 5]</text>
+<text x="596" y="134.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">+ join cost</text>
+<text x="166" y="176.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Subsequence ending at index 6</text>
+<rect x="24" y="194" width="32" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="40" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">8</text>
+<rect x="60" y="194" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="76" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="96" y="194" width="32" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="112" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">4</text>
+<rect x="132" y="194" width="32" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="148" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">3</text>
+<rect x="168" y="194" width="32" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="184" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<rect x="204" y="194" width="32" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="220" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">2</text>
+<rect x="240" y="194" width="32" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="256" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">6</text>
+<rect x="276" y="194" width="32" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="292" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">7</text>
+<path d="M76 191 Q154 181 213.08 189.95" fill="none" stroke="#195eac" stroke-width="1.9"/>
+<path d="M211.64 192.78 L219.01 190.85 L212.54 186.83 L211.64 192.78" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="98" y="250.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1 ≤ 2</text>
+<text x="181" y="250.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[2]</text>
+<text x="236" y="250.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">+ 1</text>
+<text x="498" y="176.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Alice takes the left pot</text>
+<rect x="385" y="194" width="52" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="411" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">2</text>
+<rect x="443" y="194" width="52" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="469" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">3</text>
+<rect x="501" y="194" width="52" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="527" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="559" y="194" width="52" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="585" y="214.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<text x="404" y="250.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Alice gets 2</text>
+<text x="555" y="250.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Bob gets DP[2, 4]</text>
+<text x="166" y="293.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Take activity B</text>
+<rect x="31.5" y="311" width="49" height="28" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="56" y="331.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">A</text>
+<rect x="86.5" y="311" width="49" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="111" y="331.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">B</text>
+<rect x="141.5" y="311" width="49" height="28" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="166" y="331.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">C</text>
+<rect x="196.5" y="311" width="49" height="28" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="221" y="331.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">D</text>
+<rect x="251.5" y="311" width="49" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="276" y="331.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">E</text>
+<text x="191" y="359.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Skip C, D</text>
+<text x="113" y="388.5" fill="#0f7666" font-size="21" font-weight="650">v<tspan dy="4" font-size="15">B</tspan></text>
+<text x="150" y="389.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">+</text>
+<text x="209" y="389.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[5]</text>
+<text x="498" y="293.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">LCS ending in B</text>
+<rect x="428" y="304" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="444" y="324.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A</text>
+<rect x="464" y="304" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="480" y="324.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">B</text>
+<rect x="500" y="304" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="516" y="324.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">C</text>
+<rect x="536" y="304" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="552" y="324.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A</text>
+<rect x="572" y="304" width="32" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="588" y="324.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">B</text>
+<rect x="392" y="336" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="408" y="356.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A</text>
+<rect x="428" y="336" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="444" y="356.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A</text>
+<rect x="464" y="336" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="480" y="356.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">B</text>
+<rect x="500" y="336" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="516" y="356.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">C</text>
+<rect x="536" y="336" width="32" height="28" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="552" y="356.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A</text>
+<rect x="572" y="336" width="32" height="28" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="588" y="356.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">B</text>
+<text x="473" y="389.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">DP[4, 5]</text>
+<text x="542" y="389.2" font-size="18.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">+ 1</text>
+</g></svg>

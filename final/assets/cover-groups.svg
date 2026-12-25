@@ -1,0 +1,111 @@
+<svg width="580" height="218" viewBox="0 0 580 218" xmlns="http://www.w3.org/2000/svg"><rect width="580" height="218" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="289" y="19.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">The 12 green vertices cover all edges</text>
+<path d="M129.5 42 L129.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="129.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M158.5 42 L158.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="158.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M187.5 42 L187.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="187.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M216.5 42 L216.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="216.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M245.5 42 L245.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="245.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M274.5 42 L274.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="274.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M303.5 42 L303.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="303.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M332.5 42 L332.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="332.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M361.5 42 L361.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="361.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M390.5 42 L390.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="390.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M419.5 42 L419.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="419.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<path d="M448.5 42 L448.5 179" fill="none" stroke="#a0c7bd" stroke-width="1.35"/>
+<circle cx="448.5" cy="39" r="8.6" stroke="#0f7666" fill="#daf3ed" stroke-width="1.7"/>
+<text x="54" y="45.02" font-size="15" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Degree</text>
+<text x="520" y="45.02" font-size="15" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Greedy</text>
+<text x="54" y="74.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">4</text>
+<text x="520" y="74.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">3 picks</text>
+<rect x="119" y="59" width="108" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="235" y="59" width="108" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="351" y="59" width="108" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<circle cx="129.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="158.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="187.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="216.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="245.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="274.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="303.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="332.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="361.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="390.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="419.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="448.5" cy="69" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<text x="54" y="107.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<text x="520" y="107.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">4 picks</text>
+<rect x="119" y="92" width="79" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="206" y="92" width="79" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="293" y="92" width="79" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="380" y="92" width="79" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<circle cx="129.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="158.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="187.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="216.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="245.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="274.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="303.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="332.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="361.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="390.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="419.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="448.5" cy="102" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<text x="54" y="140.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<text x="520" y="140.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">6 picks</text>
+<rect x="119" y="125" width="50" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="177" y="125" width="50" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="235" y="125" width="50" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="293" y="125" width="50" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="351" y="125" width="50" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="409" y="125" width="50" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<circle cx="129.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="158.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="187.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="216.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="245.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="274.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="303.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="332.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="361.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="390.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="419.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="448.5" cy="135" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<text x="54" y="173.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<text x="520" y="173.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">12 picks</text>
+<rect x="119" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="148" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="177" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="206" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="235" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="264" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="293" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="322" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="351" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="380" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="409" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<rect x="438" y="158" width="21" height="20" rx="7" fill="#ffe8df" stroke="#bc4228" stroke-width="1.45"/>
+<circle cx="129.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="158.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="187.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="216.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="245.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="274.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="303.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="332.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="361.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="390.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="419.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<circle cx="448.5" cy="168" r="3.2" stroke="#bc4228" fill="#bc4228" stroke-width="0.9"/>
+<text x="289" y="206.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Orange bar = 1 vertex</text>
+</g></svg>

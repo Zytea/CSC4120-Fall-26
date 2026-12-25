@@ -1,0 +1,20 @@
+<svg width="570" height="179" viewBox="0 0 570 179" xmlns="http://www.w3.org/2000/svg"><rect width="570" height="179" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="285" y="21.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Each arrow allows only 1, …, k − 1 as intermediate vertices</text>
+<path d="M49.8 97.48 L260.31 63.93" fill="none" stroke="#195eac" stroke-width="2.6"/>
+<path d="M259.93 67.91 L268.21 62.68 L258.71 60.27 L259.93 67.91" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M300.8 62.52 L511.31 96.07" fill="none" stroke="#195eac" stroke-width="2.6"/>
+<path d="M509.71 99.73 L519.21 97.32 L510.93 92.09 L509.71 99.73" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M48.48 106.81 Q285 218 513.38 110.64" fill="none" stroke="#0f7666" stroke-width="2.6"/>
+<path d="M514.12 114.56 L520.62 107.23 L510.82 107.56 L514.12 114.56" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<circle cx="34" cy="100" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="34" y="106.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">i</text>
+<circle cx="285" cy="60" r="16" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="285" y="66.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">k</text>
+<circle cx="536" cy="100" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="536" y="106.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">j</text>
+<text x="141" y="62" font-family="Cambria Math, Cambria, serif" font-size="21" text-anchor="middle" fill="#195eac" font-style="italic">d<tspan font-size="15" dy="5">ik</tspan><tspan font-size="15" dy="-12" font-style="normal">(k−1)</tspan></text>
+<text x="427" y="62" font-family="Cambria Math, Cambria, serif" font-size="21" text-anchor="middle" fill="#195eac" font-style="italic">d<tspan font-size="15" dy="5">kj</tspan><tspan font-size="15" dy="-12" font-style="normal">(k−1)</tspan></text>
+<text x="285" y="140" font-family="Cambria Math, Cambria, serif" font-size="21" text-anchor="middle" fill="#0f7666" font-style="italic">d<tspan font-size="15" dy="5">ij</tspan><tspan font-size="15" dy="-12" font-style="normal">(k−1)</tspan></text>
+<text x="287" y="102.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">via k</text>
+<text x="93" y="157.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">avoid k</text>
+</g></svg>

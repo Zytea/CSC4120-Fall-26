@@ -1,0 +1,101 @@
+<svg width="722" height="246" viewBox="0 0 722 246" xmlns="http://www.w3.org/2000/svg"><rect width="722" height="246" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="124" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="172" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<text x="220" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<text x="268" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">3</text>
+<text x="316" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">4</text>
+<text x="364" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<text x="45" y="30.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Sum</text>
+<text x="45" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Start</text>
+<rect x="102" y="45" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="124" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="150" y="45" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="172" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="198" y="45" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="220" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="246" y="45" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="268" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="294" y="45" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="316" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="342" y="45" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="364" y="68.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<text x="45" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Item 1</text>
+<rect x="102" y="83" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="124" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="150" y="83" width="44" height="34" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="172" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="198" y="83" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="220" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="246" y="83" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="268" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="294" y="83" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="316" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="342" y="83" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="364" y="106.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<text x="45" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Item 2</text>
+<rect x="102" y="121" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="124" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="150" y="121" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="172" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="198" y="121" width="44" height="34" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="220" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="246" y="121" width="44" height="34" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="268" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="294" y="121" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="316" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<rect x="342" y="121" width="44" height="34" rx="5" fill="#f1f4f7" stroke="none" stroke-width="1.6"/>
+<text x="364" y="144.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#5c6c7a">0</text>
+<text x="45" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Item 3</text>
+<rect x="102" y="159" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="124" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="150" y="159" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="172" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="198" y="159" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="220" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="246" y="159" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="268" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="294" y="159" width="44" height="34" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="316" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="342" y="159" width="44" height="34" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="364" y="182.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">1</text>
+<text x="45" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Item 4</text>
+<rect x="102" y="197" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="124" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="150" y="197" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="172" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="198" y="197" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="220" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="246" y="197" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="268" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="294" y="197" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="316" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="342" y="197" width="44" height="34" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="364" y="220.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<path d="M414 8 L414 238" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="566" y="36.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Reconstruct sum 5</text>
+<circle cx="476" cy="76" r="16" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="476" y="82.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<circle cx="659" cy="76" r="16" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="659" y="82.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<path d="M492 76 L634 76" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M633 79.87 L642 76 L633 72.13 L633 79.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="536.66" y="67" width="61.68" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="567.5" y="82.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Skip 4</text>
+<circle cx="476" cy="124" r="16" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="476" y="130.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">5</text>
+<circle cx="659" cy="124" r="16" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="659" y="130.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">2</text>
+<path d="M492 124 L634 124" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M633 127.87 L642 124 L633 120.13 L633 127.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="536.66" y="115" width="61.68" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="567.5" y="130.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Take 3</text>
+<circle cx="476" cy="172" r="16" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="476" y="178.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2</text>
+<circle cx="659" cy="172" r="16" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="659" y="178.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">0</text>
+<path d="M492 172 L634 172" fill="none" stroke="#526578" stroke-width="1.6"/>
+<path d="M633 175.87 L642 172 L633 168.13 L633 175.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<rect x="536.66" y="163" width="61.68" height="18" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="567.5" y="178.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Take 2</text>
+<text x="565" y="226.28" font-size="18.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Green marks new sums</text>
+</g></svg>

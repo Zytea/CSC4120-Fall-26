@@ -1,0 +1,63 @@
+<svg width="712" height="213" viewBox="0 0 712 213" xmlns="http://www.w3.org/2000/svg"><rect width="712" height="213" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="178" y="22.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Decreasing X</text>
+<text x="144" y="54.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="218" y="54.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<text x="292" y="54.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<text x="55" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Start</text>
+<rect x="112.5" y="67" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="144" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="186.5" y="67" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="218" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="260.5" y="67" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="292" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="55" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">X = 2</text>
+<rect x="112.5" y="110" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="144" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="186.5" y="110" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="218" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="260.5" y="110" width="63" height="32" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="292" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<text x="55" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">X = 1</text>
+<rect x="112.5" y="153" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="144" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="186.5" y="153" width="63" height="32" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="218" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="260.5" y="153" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="292" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<path d="M239 89 L266.82 114.29" fill="none" stroke="#195eac" stroke-width="1.7"/>
+<path d="M264.06 115.85 L271.26 118.33 L268.11 111.39 L264.06 115.85" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M165 132 L192.82 157.29" fill="none" stroke="#195eac" stroke-width="1.7"/>
+<path d="M190.06 158.85 L197.26 161.33 L194.11 154.39 L190.06 158.85" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="178" y="208.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Read the old 0 at X = 1</text>
+<path d="M356 8 L356 205" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="534" y="22.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Increasing X</text>
+<text x="500" y="54.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="574" y="54.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<text x="648" y="54.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<text x="411" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Start</text>
+<rect x="468.5" y="67" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="500" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="542.5" y="67" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="574" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="616.5" y="67" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="648" y="89.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="411" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">X = 1</text>
+<rect x="468.5" y="110" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="500" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="542.5" y="110" width="63" height="32" rx="5" fill="#fff1c7" stroke="none" stroke-width="1.6"/>
+<text x="574" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#9c5a04">1</text>
+<rect x="616.5" y="110" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="648" y="132.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="411" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">X = 2</text>
+<rect x="468.5" y="153" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="500" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="542.5" y="153" width="63" height="32" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="574" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<rect x="616.5" y="153" width="63" height="32" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="648" y="175.11" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">2</text>
+<path d="M521 89 L548.82 114.29" fill="none" stroke="#195eac" stroke-width="1.7"/>
+<path d="M546.06 115.85 L553.26 118.33 L550.11 111.39 L546.06 115.85" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<path d="M595 132 L622.82 157.29" fill="none" stroke="#bc4228" stroke-width="1.7"/>
+<path d="M620.06 158.85 L627.26 161.33 L624.11 154.39 L620.06 158.85" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<text x="534" y="208.12" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Reuse the new 1 at X = 1</text>
+</g></svg>

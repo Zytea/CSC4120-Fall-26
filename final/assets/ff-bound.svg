@@ -1,0 +1,17 @@
+<svg width="620" height="137" viewBox="0 0 620 137" xmlns="http://www.w3.org/2000/svg"><rect width="620" height="137" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="9" y="48.7" font-size="17" font-weight="650" font-style="normal" text-anchor="start" fill="#182e40">Earlier i</text>
+<rect x="109" y="24" width="264" height="38" rx="3" fill="#ffffff" stroke="#b6c4cf" stroke-width="1.4"/>
+<rect x="109.5" y="25.5" width="195" height="35" rx="3" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="207" y="48.36" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">load at arrival</text>
+<rect x="308" y="25.5" width="104" height="35" rx="2" fill="#ffe8df" stroke="#bc4228" stroke-width="1.5"/>
+<text x="360" y="48.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">x</text>
+<text x="501" y="48.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Exceeds capacity</text>
+<text x="9" y="104.69" font-size="17" font-weight="650" font-style="normal" text-anchor="start" fill="#182e40">Later j</text>
+<rect x="109" y="80" width="264" height="38" rx="3" fill="#ffffff" stroke="#b6c4cf" stroke-width="1.4"/>
+<rect x="111" y="81.5" width="104" height="35" rx="3" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="163" y="104.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">x</text>
+<rect x="217" y="81.5" width="92" height="35" rx="3" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="263" y="104.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<text x="501" y="104.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">First item in j</text>
+<path d="M373 11 L373 124" fill="none" stroke="#182e40" stroke-width="1.75" stroke-dasharray="5 4"/>
+</g></svg>

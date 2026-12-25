@@ -1,0 +1,26 @@
+<svg width="623" height="115" viewBox="0 0 623 115" xmlns="http://www.w3.org/2000/svg"><rect width="623" height="115" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="33.5" y="42" width="63" height="30" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="65" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">i</text>
+<rect x="103.5" y="42" width="63" height="30" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="135" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<rect x="173.5" y="42" width="63" height="30" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="205" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac"></text>
+<rect x="243.5" y="42" width="63" height="30" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="275" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">j − 1</text>
+<rect x="313.5" y="42" width="63" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="345" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">j</text>
+<rect x="383.5" y="42" width="63" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="415" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="453.5" y="42" width="63" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="485" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666"></text>
+<rect x="523.5" y="42" width="63" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="555" y="62.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">n − 1</text>
+<text x="313" y="17.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Cost from word i onward</text>
+<path d="M36 36 L36 29" fill="none" stroke="#182e40" stroke-width="1.6"/>
+<path d="M36 29 L585 29" fill="none" stroke="#182e40" stroke-width="1.6"/>
+<path d="M585 29 L585 36" fill="none" stroke="#182e40" stroke-width="1.6"/>
+<path d="M35 78 L35 85 L305 85 L305 78" fill="none" stroke="#195eac" stroke-width="1.6"/>
+<text x="170" y="107.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">First line</text>
+<path d="M315 78 L315 85 L585 85 L585 78" fill="none" stroke="#0f7666" stroke-width="1.6"/>
+<text x="450" y="107.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Best layout from j onward</text>
+</g></svg>

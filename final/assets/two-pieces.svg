@@ -1,0 +1,40 @@
+<svg width="674" height="197" viewBox="0 0 674 197" xmlns="http://www.w3.org/2000/svg"><rect width="674" height="197" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M261 8 L261 189" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="131" y="23.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">No directed cycle on all 3</text>
+<path d="M60 100 L111 100" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M110 103.44 L118 100 L110 96.56 L110 103.44" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M119 112 L68 112" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M69 108.56 L61 112 L69 115.44 L69 108.56" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M149 100 L200 100" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M199 103.44 L207 100 L199 96.56 L199 103.44" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M208 112 L157 112" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M158 108.56 L150 112 L158 115.44 L158 108.56" fill="#526578" stroke="#526578" stroke-width="1"/>
+<circle cx="45" cy="106" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="45" y="111.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<circle cx="134" cy="106" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="134" y="111.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<circle cx="223" cy="106" r="16" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="223" y="111.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<text x="471" y="23.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">A cycle that skips an internal edge</text>
+<path d="M366 60 L566 60" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M566 60 L616 113" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M616 113 L566 164" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M566 164 L366 164" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M366 164 L316 113" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M316 113 L366 60" fill="none" stroke="#195eac" stroke-width="2.9"/>
+<path d="M366 60 L566 164" fill="none" stroke="#bc4228" stroke-width="1.8" stroke-dasharray="5 4"/>
+<rect x="331" y="42.5" width="70" height="35" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="366" y="65.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">1 out</text>
+<rect x="531" y="42.5" width="70" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="566" y="65.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2 in</text>
+<rect x="581" y="95.5" width="70" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="616" y="118.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2 out</text>
+<rect x="531" y="146.5" width="70" height="35" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="566" y="169.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">1 in</text>
+<rect x="331" y="146.5" width="70" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="366" y="169.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3 out</text>
+<rect x="281" y="95.5" width="70" height="35" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="316" y="118.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3 in</text>
+<rect x="424" y="99" width="86" height="26" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="467" y="117.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">skipped</text>
+</g></svg>

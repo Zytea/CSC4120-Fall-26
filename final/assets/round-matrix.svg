@@ -1,0 +1,64 @@
+<svg width="620" height="204" viewBox="0 0 620 204" xmlns="http://www.w3.org/2000/svg"><rect width="620" height="204" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="85" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Input</text>
+<path d="M22 39 L16 39 L16 145 L22 145" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M148 39 L154 39 L154 145 L148 145" fill="none" stroke="#526578" stroke-width="1.8"/>
+<text x="40" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">1.2</text>
+<text x="85" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.4</text>
+<text x="130" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">2.4</text>
+<text x="40" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.8</text>
+<text x="85" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">1.8</text>
+<text x="130" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.4</text>
+<rect x="21" y="112.5" width="38" height="29" rx="4" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<text x="40" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<text x="85" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.8</text>
+<text x="130" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.2</text>
+<text x="85" y="170.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">Gray stays fixed</text>
+<text x="286" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Fractional parts</text>
+<path d="M223 39 L217 39 L217 145 L223 145" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M349 39 L355 39 L355 145 L349 145" fill="none" stroke="#526578" stroke-width="1.8"/>
+<rect x="363.5" y="43.5" width="29" height="27" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="378" y="62.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<text x="241" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.2</text>
+<text x="286" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.4</text>
+<text x="331" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.4</text>
+<rect x="363.5" y="78.5" width="29" height="27" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="378" y="97.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2</text>
+<text x="241" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.8</text>
+<text x="286" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.8</text>
+<text x="331" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.4</text>
+<rect x="363.5" y="113.5" width="29" height="27" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="378" y="132.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="222" y="112.5" width="38" height="29" rx="4" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<text x="241" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="286" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.8</text>
+<text x="331" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0.2</text>
+<rect x="226.5" y="153" width="29" height="26" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="241" y="171.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<rect x="271.5" y="153" width="29" height="26" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="286" y="171.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">2</text>
+<rect x="316.5" y="153" width="29" height="26" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="331" y="171.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">1</text>
+<text x="322" y="199.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Required increases</text>
+<text x="538" y="24.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Rounded</text>
+<path d="M475 39 L469 39 L469 145 L475 145" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M601 39 L607 39 L607 145 L601 145" fill="none" stroke="#526578" stroke-width="1.8"/>
+<text x="493" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<text x="538" y="62.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0</text>
+<rect x="565" y="42.5" width="36" height="29" rx="4" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="583" y="62.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">3</text>
+<rect x="475" y="77.5" width="36" height="29" rx="4" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="493" y="97.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">1</text>
+<rect x="520" y="77.5" width="36" height="29" rx="4" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="538" y="97.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">2</text>
+<text x="583" y="97.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0</text>
+<rect x="474" y="112.5" width="38" height="29" rx="4" fill="#edf3f8" stroke="none" stroke-width="1"/>
+<text x="493" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<rect x="520" y="112.5" width="36" height="29" rx="4" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<text x="538" y="132.86" font-size="17.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">1</text>
+<text x="583" y="132.86" font-size="17.5" font-weight="450" font-style="normal" text-anchor="middle" fill="#182e40">0</text>
+<text x="538" y="170.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Green rounds up</text>
+<path d="M173 92 L193 92" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M192 95.87 L201 92 L192 88.13 L192 95.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M423 92 L443 92" fill="none" stroke="#526578" stroke-width="2.2"/>
+<path d="M442 95.87 L451 92 L442 88.13 L442 95.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+</g></svg>

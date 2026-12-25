@@ -1,0 +1,26 @@
+<svg width="620" height="145" viewBox="0 0 620 145" xmlns="http://www.w3.org/2000/svg"><rect width="620" height="145" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="127" y="54.7" font-size="17" font-weight="650" font-style="normal" text-anchor="end" fill="#182e40">Optimum</text>
+<text x="127" y="104.69" font-size="17" font-weight="650" font-style="normal" text-anchor="end" fill="#182e40">Swap in g</text>
+<rect x="173" y="33" width="106" height="32" rx="4" fill="#e4efff" stroke="#195eac" stroke-width="1.6"/>
+<text x="226" y="55.37" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">o</text>
+<rect x="150" y="83" width="90" height="32" rx="4" fill="#daf3ed" stroke="#0f7666" stroke-width="1.6"/>
+<text x="195" y="105.36" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">g</text>
+<rect x="320" y="33" width="79" height="32" rx="4" fill="#edf3f8" stroke="#b6c4cf" stroke-width="1.2"/>
+<text x="359.5" y="55.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a₂</text>
+<rect x="320" y="83" width="79" height="32" rx="4" fill="#edf3f8" stroke="#b6c4cf" stroke-width="1.2"/>
+<text x="359.5" y="105.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a₂</text>
+<rect x="415" y="33" width="61" height="32" rx="4" fill="#edf3f8" stroke="#b6c4cf" stroke-width="1.2"/>
+<text x="445.5" y="55.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a₃</text>
+<rect x="415" y="83" width="61" height="32" rx="4" fill="#edf3f8" stroke="#b6c4cf" stroke-width="1.2"/>
+<text x="445.5" y="105.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a₃</text>
+<rect x="500" y="33" width="89" height="32" rx="4" fill="#edf3f8" stroke="#b6c4cf" stroke-width="1.2"/>
+<text x="544.5" y="55.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a₄</text>
+<rect x="500" y="83" width="89" height="32" rx="4" fill="#edf3f8" stroke="#b6c4cf" stroke-width="1.2"/>
+<text x="544.5" y="105.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a₄</text>
+<path d="M320 22 L320 119" fill="none" stroke="#526578" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="441" y="20.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Keep every later activity</text>
+<path d="M279 66 L279 118" fill="none" stroke="#195eac" stroke-width="1.5" stroke-dasharray="3 5"/>
+<path d="M240 115 L240 119" fill="none" stroke="#0f7666" stroke-width="1.5"/>
+<text x="241" y="137.36" font-size="16" font-weight="650" font-style="normal" text-anchor="end" fill="#0f7666">end of g</text>
+<text x="269" y="137.36" font-size="16" font-weight="650" font-style="normal" text-anchor="start" fill="#195eac">end of o</text>
+</g></svg>

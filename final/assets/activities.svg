@@ -1,0 +1,21 @@
+<svg width="594" height="153" viewBox="0 0 594 153" xmlns="http://www.w3.org/2000/svg"><rect width="594" height="153" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="70" y="139.11" font-size="15.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<path d="M70 5 L70 118" fill="none" stroke="#dce5eb" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="174" y="139.11" font-size="15.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<path d="M174 5 L174 118" fill="none" stroke="#dce5eb" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="278" y="139.11" font-size="15.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<path d="M278 5 L278 118" fill="none" stroke="#dce5eb" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="382" y="139.11" font-size="15.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">3</text>
+<path d="M382 5 L382 118" fill="none" stroke="#dce5eb" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="486" y="139.11" font-size="15.25" font-weight="450" font-style="normal" text-anchor="middle" fill="#526578">4</text>
+<path d="M486 5 L486 118" fill="none" stroke="#dce5eb" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="35" y="30.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">A</text>
+<rect x="174" y="9" width="104" height="30" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="226" y="29.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Value 1</text>
+<text x="35" y="68.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">B</text>
+<rect x="278" y="47" width="104" height="30" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="330" y="67.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Value 1</text>
+<text x="35" y="106.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">C</text>
+<rect x="70" y="85" width="416" height="30" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="278" y="105.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Value 3</text>
+</g></svg>

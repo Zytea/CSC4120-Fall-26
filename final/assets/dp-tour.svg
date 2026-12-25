@@ -1,0 +1,42 @@
+<svg width="436" height="223" viewBox="0 0 436 223" xmlns="http://www.w3.org/2000/svg"><rect width="436" height="223" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M56 29 L215 29" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M39 46 L39 179" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M51.86 40.12 L219.14 184.88" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M55.55 32.89 L379.45 109.11" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M219.14 40.12 L51.86 184.88" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M232 46 L232 179" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M247.13 36.75 L380.87 105.25" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M56 196 L215 196" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M55.56 192.15 L379.44 116.85" fill="none" stroke="#526578" stroke-width="1.9"/>
+<path d="M247.17 188.32 L380.83 120.68" fill="none" stroke="#526578" stroke-width="1.9"/>
+<rect x="127.57" y="19.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="135.5" y="34.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<rect x="31.07" y="103" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="39" y="118.19" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<rect x="89.9" y="71.27" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="97.83" y="86.47" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1</text>
+<rect x="159.59" y="49.74" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="167.52" y="64.94" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">4</text>
+<rect x="92.83" y="133.06" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="100.76" y="148.25" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<rect x="224.07" y="103" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="232" y="118.19" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<rect x="306.07" y="61.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="314" y="76.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3</text>
+<rect x="127.57" y="186.5" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="135.5" y="201.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<rect x="166.73" y="154.96" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="174.66" y="170.15" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2</text>
+<rect x="306.07" y="145" width="15.86" height="19" rx="3" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="314" y="160.19" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">4</text>
+<circle cx="39" cy="29" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="39" y="35.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">A</text>
+<circle cx="232" cy="29" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="232" y="35.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">B</text>
+<circle cx="39" cy="196" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="39" y="202.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">C</text>
+<circle cx="232" cy="196" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="232" y="202.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">D</text>
+<circle cx="396" cy="113" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="396" y="119.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">E</text>
+</g></svg>

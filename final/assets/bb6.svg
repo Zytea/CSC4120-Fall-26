@@ -1,0 +1,29 @@
+<svg width="548" height="212" viewBox="0 0 548 212" xmlns="http://www.w3.org/2000/svg"><rect width="548" height="212" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M118 180 L302 180" fill="none" stroke="#526578" stroke-width="1.75"/>
+<path d="M302 180 L396 105" fill="none" stroke="#195eac" stroke-width="5.7"/>
+<path d="M396 105 L302 29" fill="none" stroke="#195eac" stroke-width="5.7"/>
+<path d="M302 29 L118 29" fill="none" stroke="#526578" stroke-width="1.75"/>
+<path d="M118 29 L26 105" fill="none" stroke="#195eac" stroke-width="5.7"/>
+<path d="M118 180 L26 105" fill="none" stroke="#195eac" stroke-width="5.7"/>
+<path d="M118 180 L396 105" fill="none" stroke="#526578" stroke-width="1.75"/>
+<path d="M302 180 L26 105" fill="none" stroke="#526578" stroke-width="1.75"/>
+<path d="M396 105 L26 105" fill="none" stroke="#195eac" stroke-width="5.7"/>
+<path d="M302 29 L26 105" fill="none" stroke="#526578" stroke-width="1.75"/>
+<path d="M396 105 L118 29" fill="none" stroke="#526578" stroke-width="1.75"/>
+<circle cx="118" cy="180" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="118" y="185.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">A</text>
+<circle cx="302" cy="180" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="302" y="185.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">B</text>
+<circle cx="396" cy="105" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="396" y="110.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">C</text>
+<circle cx="302" cy="29" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="302" y="34.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">D</text>
+<circle cx="118" cy="29" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="118" y="34.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">E</text>
+<circle cx="26" cy="105" r="17" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="26" y="110.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">G</text>
+<path d="M442 53 L521 53" fill="none" stroke="#526578" stroke-width="1.75"/>
+<text x="481" y="80.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Cost 1</text>
+<path d="M442 155 L521 155" fill="none" stroke="#195eac" stroke-width="5.7"/>
+<text x="481" y="182.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Cost 2</text>
+</g></svg>

@@ -1,0 +1,49 @@
+<svg width="637" height="174" viewBox="0 0 637 174" xmlns="http://www.w3.org/2000/svg"><rect width="637" height="174" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<rect x="12" y="63" width="120" height="106" rx="26" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<rect x="153" y="63" width="149" height="106" rx="26" fill="#e4efff" stroke="none" stroke-width="1"/>
+<path d="M92 115 L37 83" fill="none" stroke="#0f7666" stroke-width="3.1"/>
+<path d="M92 115 L46 149" fill="none" stroke="#0f7666" stroke-width="3.1"/>
+<path d="M231 112 L274 83" fill="none" stroke="#195eac" stroke-width="3.1"/>
+<path d="M231 112 L275 149" fill="none" stroke="#195eac" stroke-width="3.1"/>
+<path d="M231 112 L176 148" fill="none" stroke="#195eac" stroke-width="3.1"/>
+<text x="159" y="23.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1 plant per tree</text>
+<path d="M92 60 L92 85" fill="none" stroke="#0f7666" stroke-width="1.7"/>
+<path d="M88.13 84 L92 93 L95.87 84 L88.13 84" fill="#0f7666" stroke="#0f7666" stroke-width="1"/>
+<text x="92" y="53.52" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">plant</text>
+<path d="M231 60 L231 82" fill="none" stroke="#195eac" stroke-width="1.7"/>
+<path d="M227.13 81 L231 90 L234.87 81 L227.13 81" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="231" y="53.52" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">plant</text>
+<circle cx="92" cy="115" r="16" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="92" y="120.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">i</text>
+<circle cx="37" cy="83" r="6" stroke="#0f7666" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="46" cy="149" r="6" stroke="#0f7666" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="231" cy="112" r="16" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="231" y="117.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">j</text>
+<circle cx="274" cy="83" r="6" stroke="#195eac" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="275" cy="149" r="6" stroke="#195eac" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="176" cy="148" r="6" stroke="#195eac" fill="#ffffff" stroke-width="2.4"/>
+<rect x="330" y="63" width="120" height="106" rx="26" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<rect x="471" y="63" width="149" height="106" rx="26" fill="#e4efff" stroke="none" stroke-width="1"/>
+<path d="M410 115 L355 83" fill="none" stroke="#0f7666" stroke-width="3.1"/>
+<path d="M410 115 L364 149" fill="none" stroke="#0f7666" stroke-width="3.1"/>
+<path d="M549 112 L592 83" fill="none" stroke="#195eac" stroke-width="3.1"/>
+<path d="M549 112 L593 149" fill="none" stroke="#195eac" stroke-width="3.1"/>
+<path d="M549 112 L494 148" fill="none" stroke="#195eac" stroke-width="3.1"/>
+<text x="477" y="21.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">1 edge per plant</text>
+<path d="M318 8 L318 166" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<path d="M477 51 L410 115" fill="none" stroke="#bc4228" stroke-width="3.4"/>
+<text x="426.5" y="78.03" font-size="18" font-weight="650" font-style="italic" text-anchor="middle" fill="#bc4228" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">cᵢ</text>
+<path d="M477 51 L549 112" fill="none" stroke="#bc4228" stroke-width="3.4"/>
+<text x="530" y="76.53" font-size="18" font-weight="650" font-style="italic" text-anchor="middle" fill="#bc4228" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">cⱼ</text>
+<circle cx="477" cy="51" r="16" stroke="#bc4228" fill="#ffe8df" stroke-width="1.9"/>
+<text x="477" y="56.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">x</text>
+<circle cx="410" cy="115" r="16" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="410" y="120.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">i</text>
+<circle cx="355" cy="83" r="6" stroke="#0f7666" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="364" cy="149" r="6" stroke="#0f7666" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="549" cy="112" r="16" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="549" y="117.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">j</text>
+<circle cx="592" cy="83" r="6" stroke="#195eac" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="593" cy="149" r="6" stroke="#195eac" fill="#ffffff" stroke-width="2.4"/>
+<circle cx="494" cy="148" r="6" stroke="#195eac" fill="#ffffff" stroke-width="2.4"/>
+</g></svg>

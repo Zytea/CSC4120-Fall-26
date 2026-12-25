@@ -1,0 +1,59 @@
+<svg width="744" height="215" viewBox="0 0 744 215" xmlns="http://www.w3.org/2000/svg"><rect width="744" height="215" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M47.82 86.18 L163.88 37.31" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M164.46 41.27 L171.25 34.21 L161.46 34.13 L164.46 41.27" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M199.82 33.82 L315.88 82.69" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M313.46 85.87 L323.25 85.79 L316.46 78.73 L313.46 85.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M49 92 L162 92" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M161 95.87 L170 92 L161 88.13 L161 95.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M201 92 L314 92" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M313 95.87 L322 92 L313 88.13 L313 95.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M47.82 97.82 L163.88 146.69" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M161.46 149.87 L171.25 149.79 L164.46 142.73 L161.46 149.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M199.82 150.18 L315.88 101.31" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M316.46 105.27 L323.25 98.21 L313.46 98.13 L316.46 105.27" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M328.87 103.9 Q186 290 48.61 111.04" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<path d="M52.29 109.47 L43.74 104.69 L46.15 114.19 L52.29 109.47" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<rect x="143" y="180" width="86" height="24" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="186" y="198.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Only exit</text>
+<circle cx="34" cy="92" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="34" y="98.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">s</text>
+<circle cx="338" cy="92" r="15" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="338" y="98.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">t</text>
+<circle cx="186" cy="28" r="15" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="186" y="34.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">a</text>
+<circle cx="186" cy="92" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="186" y="98.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">b</text>
+<circle cx="186" cy="156" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="186" y="162.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">c</text>
+<rect x="229.5" y="6.5" width="105" height="27" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="282" y="26.44" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A = {t, a}</text>
+<path d="M372 8 L372 207" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<path d="M419.82 86.18 L535.88 37.31" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M536.46 41.27 L543.25 34.21 L533.46 34.13 L536.46 41.27" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M571.82 33.82 L687.88 82.69" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M685.46 85.87 L695.25 85.79 L688.46 78.73 L685.46 85.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M421 92 L534 92" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M533 95.87 L542 92 L533 88.13 L533 95.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M573 92 L686 92" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M685 95.87 L694 92 L685 88.13 L685 95.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M419.82 97.82 L535.88 146.69" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M533.46 149.87 L543.25 149.79 L536.46 142.73 L533.46 149.87" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M571.82 150.18 L687.88 101.31" fill="none" stroke="#526578" stroke-width="1.8"/>
+<path d="M688.46 105.27 L695.25 98.21 L685.46 98.13 L688.46 105.27" fill="#526578" stroke="#526578" stroke-width="1"/>
+<path d="M700.87 103.9 Q558 290 420.61 111.04" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<path d="M424.29 109.47 L415.74 104.69 L418.15 114.19 L424.29 109.47" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<rect x="515" y="180" width="86" height="24" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="558" y="198.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Only exit</text>
+<circle cx="406" cy="92" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="406" y="98.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">s</text>
+<circle cx="710" cy="92" r="15" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="710" y="98.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">t</text>
+<circle cx="558" cy="28" r="15" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="558" y="34.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">a</text>
+<circle cx="558" cy="92" r="15" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="558" y="98.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">b</text>
+<circle cx="558" cy="156" r="15" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="558" y="162.45" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">c</text>
+<rect x="588.45" y="6.5" width="131.1" height="27" rx="5" fill="#e4efff" stroke="none" stroke-width="1.6"/>
+<text x="654" y="26.44" font-size="19.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A = {t, b, c}</text>
+</g></svg>

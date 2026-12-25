@@ -1,0 +1,48 @@
+<svg width="663" height="182" viewBox="0 0 663 182" xmlns="http://www.w3.org/2000/svg"><rect width="663" height="182" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="164" y="23.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Target tree T*</text>
+<rect x="3" y="39" width="144" height="136" rx="11" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="183" y="39" width="144" height="136" rx="11" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<path d="M165 38 L165 176" fill="none" stroke="#526578" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M73 68 L36 144" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M73 68 L117 144" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M258 68 L212 144" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M258 68 L294 144" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M73 68 L258 68" fill="none" stroke="#0f7666" stroke-width="3"/>
+<text x="165" y="73.03" font-size="18" font-weight="650" font-style="italic" text-anchor="middle" fill="#0f7666" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">e</text>
+<circle cx="73" cy="68" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="73" y="73.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">u</text>
+<circle cx="36" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="36" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="117" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="117" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="258" cy="68" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="258" y="73.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<circle cx="212" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="212" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+<circle cx="294" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="294" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<text x="497" y="23.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Current tree T</text>
+<rect x="336" y="39" width="144" height="136" rx="11" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="516" y="39" width="144" height="136" rx="11" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<path d="M498 38 L498 176" fill="none" stroke="#526578" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M406 68 L369 144" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M369 144 L450 144" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M450 144 L545 144" fill="none" stroke="#bc4228" stroke-width="2.8"/>
+<path d="M545 144 L591 68" fill="none" stroke="#195eac" stroke-width="2.8"/>
+<path d="M627 144 L545 144" fill="none" stroke="#526578" stroke-width="2.8"/>
+<path d="M406 68 L591 68" fill="none" stroke="#0f7666" stroke-width="2.6" stroke-dasharray="7 4"/>
+<text x="498" y="149.03" font-size="18" font-weight="650" font-style="italic" text-anchor="middle" fill="#bc4228" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">f</text>
+<text x="498" y="73.03" font-size="18" font-weight="650" font-style="italic" text-anchor="middle" fill="#0f7666" stroke="white" stroke-width="6" paint-order="stroke" stroke-linejoin="round">e</text>
+<circle cx="406" cy="68" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="406" y="73.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">u</text>
+<circle cx="369" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="369" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="450" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="450" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="591" cy="68" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="591" y="73.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">v</text>
+<circle cx="545" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="545" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+<circle cx="627" cy="144" r="15" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="627" y="149.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+</g></svg>

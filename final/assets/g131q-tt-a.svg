@@ -1,0 +1,56 @@
+<svg width="652" height="182" viewBox="0 0 652 182" xmlns="http://www.w3.org/2000/svg"><rect width="652" height="182" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M325 8 L325 174" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="163" y="21.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Any forest with 3 trees</text>
+<rect x="7" y="31" width="104" height="105" rx="16" fill="#e4efff" stroke="none" stroke-width="1"/>
+<rect x="122" y="31" width="108" height="105" rx="16" fill="#daf3ed" stroke="none" stroke-width="1"/>
+<rect x="251" y="31" width="65" height="105" rx="16" fill="#fff1c7" stroke="none" stroke-width="1"/>
+<path d="M59 57 L145 49" fill="none" stroke="#0f7666" stroke-width="3.6"/>
+<path d="M207 117 L285 88" fill="none" stroke="#0f7666" stroke-width="3.6"/>
+<path d="M25 118 L59 57" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M59 57 L93 118" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M145 49 L207 49" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M207 49 L207 117" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M145 49 L145 117" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<circle cx="25" cy="118" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="25" y="123.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="59" cy="57" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="59" y="62.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="93" cy="118" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="93" y="123.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<circle cx="145" cy="49" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="145" y="54.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+<circle cx="207" cy="49" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="207" y="54.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">e</text>
+<circle cx="207" cy="117" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="207" y="122.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">f</text>
+<circle cx="145" cy="117" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="145" y="122.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">g</text>
+<circle cx="285" cy="88" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="285" y="93.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">h</text>
+<text x="162" y="162.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Join with 2 edges of T</text>
+<text x="489" y="21.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">3 optimal tours</text>
+<path d="M351 118 L419 118" fill="none" stroke="#bc4228" stroke-width="2.7" stroke-dasharray="5 5"/>
+<path d="M533 117 L471 117" fill="none" stroke="#bc4228" stroke-width="2.7" stroke-dasharray="5 5"/>
+<path d="M351 118 L385 57" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M385 57 L419 118" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M471 49 L533 49" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M533 49 L533 117" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<path d="M471 49 L471 117" fill="none" stroke="#182e40" stroke-width="2.4"/>
+<circle cx="351" cy="118" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="351" y="123.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="385" cy="57" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="385" y="62.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="419" cy="118" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="419" y="123.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<circle cx="471" cy="49" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="471" y="54.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+<circle cx="533" cy="49" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="533" y="54.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">e</text>
+<circle cx="533" cy="117" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="533" y="122.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">f</text>
+<circle cx="471" cy="117" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="471" y="122.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">g</text>
+<circle cx="611" cy="88" r="12" stroke="#182e40" fill="#ffffff" stroke-width="1.6"/>
+<text x="611" y="93.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">h</text>
+<text x="488" y="162.61" font-size="16.75" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Open each nonsingleton tour</text>
+</g></svg>

@@ -1,0 +1,27 @@
+<svg width="590" height="148" viewBox="0 0 590 148" xmlns="http://www.w3.org/2000/svg"><rect width="590" height="148" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="178" y="21.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Sets in an optimal cover</text>
+<rect x="8" y="38" width="156" height="93" rx="30" fill="none" stroke="#195eac" stroke-width="2"/>
+<rect x="124" y="51" width="148" height="69" rx="28" fill="none" stroke="#0f7666" stroke-width="2"/>
+<rect x="235" y="34" width="112" height="102" rx="28" fill="none" stroke="#7044a2" stroke-width="2"/>
+<circle cx="32" cy="75" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="52" cy="103" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="91" cy="84" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="144" cy="85" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="198" cy="101" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="253" cy="81" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="318" cy="68" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="292" cy="114" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="56" cy="54" r="6" stroke="#b6c4cf" fill="#b6c4cf" stroke-width="1.2"/>
+<circle cx="107" cy="113" r="6" stroke="#b6c4cf" fill="#b6c4cf" stroke-width="1.2"/>
+<circle cx="192" cy="69" r="6" stroke="#b6c4cf" fill="#b6c4cf" stroke-width="1.2"/>
+<circle cx="298" cy="87" r="6" stroke="#b6c4cf" fill="#b6c4cf" stroke-width="1.2"/>
+<circle cx="144" cy="85" r="12" stroke="#bc4228" fill="none" stroke-width="1.7"/>
+<circle cx="253" cy="81" r="12" stroke="#bc4228" fill="none" stroke-width="1.7"/>
+<circle cx="383" cy="38" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<circle cx="383" cy="77" r="6" stroke="#b6c4cf" fill="#b6c4cf" stroke-width="1.2"/>
+<circle cx="383" cy="116" r="12" stroke="#bc4228" fill="none" stroke-width="1.7"/>
+<circle cx="383" cy="116" r="6" stroke="#182e40" fill="#182e40" stroke-width="1.2"/>
+<text x="407" y="43.36" font-size="16" font-weight="450" font-style="normal" text-anchor="start" fill="#182e40">Still uncovered</text>
+<text x="407" y="82.36" font-size="16" font-weight="450" font-style="normal" text-anchor="start" fill="#182e40">Already covered</text>
+<text x="407" y="121.36" font-size="16" font-weight="450" font-style="normal" text-anchor="start" fill="#182e40">Counted 2 times</text>
+</g></svg>

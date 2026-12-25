@@ -1,0 +1,47 @@
+<svg width="660" height="155" viewBox="0 0 660 155" xmlns="http://www.w3.org/2000/svg"><rect width="660" height="155" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="50" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">j</text>
+<text x="50" y="62.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Entry</text>
+<text x="50" y="101.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">DP[j]</text>
+<text x="118" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<rect x="85.5" y="81" width="65" height="30" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="118" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">0</text>
+<text x="190" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1</text>
+<rect x="157.5" y="42" width="65" height="30" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="190" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<rect x="157.5" y="81" width="65" height="30" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="190" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<text x="262" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">2</text>
+<rect x="229.5" y="42" width="65" height="30" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="262" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">15</text>
+<rect x="229.5" y="81" width="65" height="30" rx="5" fill="#edf3f8" stroke="none" stroke-width="1.6"/>
+<text x="262" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">20</text>
+<text x="334" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">3</text>
+<rect x="301.5" y="42" width="65" height="30" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="334" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">−30</text>
+<rect x="301.5" y="81" width="65" height="30" rx="5" fill="#ffe8df" stroke="none" stroke-width="1.6"/>
+<text x="334" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">0</text>
+<text x="406" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">4</text>
+<rect x="373.5" y="42" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="406" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">10</text>
+<rect x="373.5" y="81" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="406" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">10</text>
+<text x="478" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">5</text>
+<rect x="445.5" y="42" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="478" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">−5</text>
+<rect x="445.5" y="81" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="478" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">5</text>
+<text x="550" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">6</text>
+<rect x="517.5" y="42" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="550" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">40</text>
+<rect x="517.5" y="81" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="550" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">45</text>
+<text x="622" y="27.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">7</text>
+<rect x="589.5" y="42" width="65" height="30" rx="5" fill="#daf3ed" stroke="none" stroke-width="1.6"/>
+<text x="622" y="63.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">10</text>
+<rect x="589.5" y="81" width="65" height="30" rx="5" fill="#0f7666" stroke="none" stroke-width="1.6"/>
+<text x="622" y="102.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#ffffff">55</text>
+<path d="M334 113 L334 126 L302 126" fill="none" stroke="#bc4228" stroke-width="1.7"/>
+<text x="294" y="135.7" font-size="17" font-weight="650" font-style="normal" text-anchor="end" fill="#bc4228">20 − 30 &lt; 0</text>
+<path d="M376 119 L376 125 L652 125 L652 119" fill="none" stroke="#0f7666" stroke-width="1.7"/>
+<text x="514" y="145.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">10 − 5 + 40 + 10 = 55</text>
+</g></svg>

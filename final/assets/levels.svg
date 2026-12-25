@@ -1,0 +1,21 @@
+<svg width="633" height="147" viewBox="0 0 633 147" xmlns="http://www.w3.org/2000/svg"><rect width="633" height="147" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="158" y="23.36" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Remove u → v</text>
+<path d="M87 69 L220 69" fill="none" stroke="#195eac" stroke-width="2.7"/>
+<path d="M219 72.87 L228 69 L219 65.13 L219 72.87" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<circle cx="70" cy="69" r="17" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="70" y="75.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">u</text>
+<text x="70" y="118.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">i</text>
+<circle cx="246" cy="69" r="17" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="246" y="75.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">v</text>
+<text x="246" y="118.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">i + 1</text>
+<path d="M316 8 L316 139" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="474" y="23.36" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Restore u → v via v → u</text>
+<path d="M545 69 L412 69" fill="none" stroke="#bc4228" stroke-width="2.7"/>
+<path d="M413 65.13 L404 69 L413 72.87 L413 65.13" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<circle cx="386" cy="69" r="17" stroke="#bc4228" fill="#ffe8df" stroke-width="1.9"/>
+<text x="386" y="75.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">u</text>
+<text x="386" y="118.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">≥ i + 2</text>
+<circle cx="562" cy="69" r="17" stroke="#bc4228" fill="#ffe8df" stroke-width="1.9"/>
+<text x="562" y="75.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">v</text>
+<text x="562" y="118.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">≥ i + 1</text>
+</g></svg>

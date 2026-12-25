@@ -1,0 +1,51 @@
+<svg width="629" height="167" viewBox="0 0 629 167" xmlns="http://www.w3.org/2000/svg"><rect width="629" height="167" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="157" y="19.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Optimal tour · keep odd vertices</text>
+<path d="M157 49 L219 42 L258.32 74" fill="none" stroke="#526578" stroke-width="1.8"/>
+<circle cx="219" cy="42" r="5" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<path d="M157 49 L258.32 74" fill="none" stroke="#195eac" stroke-width="2.3" stroke-dasharray="5 4"/>
+<path d="M258.32 74 L296 99 L258.32 124" fill="none" stroke="#526578" stroke-width="1.8"/>
+<circle cx="296" cy="99" r="5" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<path d="M258.32 74 L258.32 124" fill="none" stroke="#195eac" stroke-width="2.3" stroke-dasharray="5 4"/>
+<path d="M258.32 124 L157 149" fill="none" stroke="#195eac" stroke-width="2.3"/>
+<path d="M157 149 L95 151 L55.68 124" fill="none" stroke="#526578" stroke-width="1.8"/>
+<circle cx="95" cy="151" r="5" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<path d="M157 149 L55.68 124" fill="none" stroke="#195eac" stroke-width="2.3" stroke-dasharray="5 4"/>
+<path d="M55.68 124 L55.68 74" fill="none" stroke="#195eac" stroke-width="2.3"/>
+<path d="M55.68 74 L95 42 L157 49" fill="none" stroke="#526578" stroke-width="1.8"/>
+<circle cx="95" cy="42" r="5" stroke="#526578" fill="#ffffff" stroke-width="1.6"/>
+<path d="M55.68 74 L157 49" fill="none" stroke="#195eac" stroke-width="2.3" stroke-dasharray="5 4"/>
+<circle cx="157" cy="49" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="157" y="54.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="258.32" cy="74" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="258.32" y="79.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="258.32" cy="124" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="258.32" y="129.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<circle cx="157" cy="149" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="157" y="154.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+<circle cx="55.68" cy="124" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="55.68" y="129.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">e</text>
+<circle cx="55.68" cy="74" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="55.68" y="79.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">f</text>
+<path d="M315 8 L315 159" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="472" y="19.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">2 perfect matchings</text>
+<path d="M472 49 L573.32 74" fill="none" stroke="#0f7666" stroke-width="3.8"/>
+<path d="M573.32 74 L573.32 124" fill="none" stroke="#195eac" stroke-width="3.8" stroke-dasharray="7 5"/>
+<path d="M573.32 124 L472 149" fill="none" stroke="#0f7666" stroke-width="3.8"/>
+<path d="M472 149 L370.68 124" fill="none" stroke="#195eac" stroke-width="3.8" stroke-dasharray="7 5"/>
+<path d="M370.68 124 L370.68 74" fill="none" stroke="#0f7666" stroke-width="3.8"/>
+<path d="M370.68 74 L472 49" fill="none" stroke="#195eac" stroke-width="3.8" stroke-dasharray="7 5"/>
+<circle cx="472" cy="49" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="472" y="54.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">a</text>
+<circle cx="573.32" cy="74" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="573.32" y="79.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">b</text>
+<circle cx="573.32" cy="124" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="573.32" y="129.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">c</text>
+<circle cx="472" cy="149" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="472" y="154.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">d</text>
+<circle cx="370.68" cy="124" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="370.68" y="129.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">e</text>
+<circle cx="370.68" cy="74" r="13" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="370.68" y="79.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">f</text>
+<text x="472" y="92.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">ab   cd   ef</text>
+<text x="472" y="116.44" font-size="16.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">bc   de   fa</text>
+</g></svg>

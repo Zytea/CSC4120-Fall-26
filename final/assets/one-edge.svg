@@ -1,0 +1,22 @@
+<svg width="541" height="97" viewBox="0 0 541 97" xmlns="http://www.w3.org/2000/svg"><rect width="541" height="97" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="90" y="23.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">Cover S = {u, v}</text>
+<path d="M44 64 L136 64" fill="none" stroke="#526578" stroke-width="2"/>
+<circle cx="44" cy="64" r="17" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="44" y="69.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">u</text>
+<circle cx="136" cy="64" r="17" stroke="#195eac" fill="#e4efff" stroke-width="1.9"/>
+<text x="136" y="69.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">v</text>
+<path d="M180 14 L180 85" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="270" y="23.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">V ∖ S = ∅</text>
+<path d="M224 64 L316 64" fill="none" stroke="#526578" stroke-width="2"/>
+<circle cx="224" cy="64" r="17" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="224" y="69.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">u</text>
+<circle cx="316" cy="64" r="17" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="316" y="69.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">v</text>
+<path d="M360 14 L360 85" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+<text x="450" y="23.36" font-size="16" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Optimal I = {u}</text>
+<path d="M404 64 L496 64" fill="none" stroke="#526578" stroke-width="2"/>
+<circle cx="404" cy="64" r="17" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="404" y="69.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">u</text>
+<circle cx="496" cy="64" r="17" stroke="#526578" fill="#ffffff" stroke-width="1.9"/>
+<text x="496" y="69.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">v</text>
+</g></svg>

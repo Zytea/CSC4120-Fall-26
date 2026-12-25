@@ -1,0 +1,18 @@
+<svg width="395" height="164" viewBox="0 0 395 164" xmlns="http://www.w3.org/2000/svg"><rect width="395" height="164" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M120 25 L274 25" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M120 139 L274 139" fill="none" stroke="#526578" stroke-width="2"/>
+<path d="M23 82 L120 25 L120 139 L23 82" fill="#e4efff" stroke="#195eac" stroke-width="2.5"/>
+<circle cx="23" cy="82" r="16" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="23" y="87.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">a</text>
+<circle cx="120" cy="25" r="16" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="120" y="30.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">b</text>
+<circle cx="120" cy="139" r="16" stroke="#195eac" fill="#ffffff" stroke-width="1.9"/>
+<text x="120" y="144.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">f</text>
+<path d="M274 25 L371 82 L274 139 L274 25" fill="#daf3ed" stroke="#0f7666" stroke-width="2.5"/>
+<circle cx="274" cy="25" r="16" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="274" y="30.7" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">c</text>
+<circle cx="371" cy="82" r="16" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="371" y="87.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">d</text>
+<circle cx="274" cy="139" r="16" stroke="#0f7666" fill="#ffffff" stroke-width="1.9"/>
+<text x="274" y="144.69" font-size="17" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">e</text>
+</g></svg>

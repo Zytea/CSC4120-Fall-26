@@ -1,0 +1,15 @@
+<svg width="683" height="151" viewBox="0 0 683 151" xmlns="http://www.w3.org/2000/svg"><rect width="683" height="151" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="99" cy="77" r="29" stroke="#182e40" fill="#edf3f8" stroke-width="1.9"/>
+<text x="99" y="85.04" font-size="24" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">A</text>
+<circle cx="581" cy="77" r="29" stroke="#182e40" fill="#edf3f8" stroke-width="1.9"/>
+<text x="581" y="85.04" font-size="24" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">B</text>
+<path d="M133 64 L535 64" fill="none" stroke="#bc4228" stroke-width="2.6"/>
+<path d="M534 69.16 L546 64 L534 58.84 L534 69.16" fill="#bc4228" stroke="#bc4228" stroke-width="1"/>
+<path d="M547 91 L145 91" fill="none" stroke="#195eac" stroke-width="2.6"/>
+<path d="M146 85.84 L134 91 L146 96.16 L146 85.84" fill="#195eac" stroke="#195eac" stroke-width="1"/>
+<text x="340" y="26.37" font-size="19" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Reduce A to B</text>
+<text x="340" y="51.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Hardness of A implies hardness of B</text>
+<text x="340" y="122.03" font-size="18" font-weight="650" font-style="normal" text-anchor="middle" fill="#195eac">A solver for B gives a solver for A</text>
+<text x="99" y="141.53" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Input problem</text>
+<text x="581" y="141.53" font-size="16.5" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">Target problem</text>
+</g></svg>

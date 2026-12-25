@@ -1,0 +1,28 @@
+<svg width="715" height="217" viewBox="0 0 715 217" xmlns="http://www.w3.org/2000/svg"><rect width="715" height="217" fill="white"/><g font-family="Segoe UI, Microsoft YaHei, Microsoft YaHei UI, Noto Sans CJK SC, Arial, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<path d="M183 37 L183 181" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M183 181 L39 108" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M39 108 L183 37" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M533 37 L533 181" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M533 181 L677 108" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M677 108 L533 37" fill="none" stroke="#526578" stroke-width="2.3"/>
+<path d="M183 37 L533 37" fill="none" stroke="#bc4228" stroke-width="2.3"/>
+<path d="M183 181 L533 181" fill="none" stroke="#bc4228" stroke-width="2.3"/>
+<circle cx="183" cy="37" r="22" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="183" y="43.03" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">x</text>
+<circle cx="183" cy="181" r="22" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="183" y="187.03" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">y</text>
+<circle cx="39" cy="108" r="22" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="39" y="114.03" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">z</text>
+<circle cx="533" cy="37" r="22" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="533" y="43.03" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">¬x</text>
+<circle cx="533" cy="181" r="22" stroke="#0f7666" fill="#daf3ed" stroke-width="1.9"/>
+<text x="533" y="187.03" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">¬y</text>
+<circle cx="677" cy="108" r="22" stroke="#182e40" fill="#ffffff" stroke-width="1.9"/>
+<text x="677" y="114.03" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#182e40">w</text>
+<rect x="305.5" y="22.5" width="99" height="27" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="355" y="41.78" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Conflict</text>
+<rect x="305.5" y="166.5" width="99" height="27" rx="5" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="355" y="185.78" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#bc4228">Conflict</text>
+<text x="356" y="92.78" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#526578">1 per triangle</text>
+<text x="356" y="129.77" font-size="18.25" font-weight="650" font-style="normal" text-anchor="middle" fill="#0f7666">Choose x and ¬y</text>
+</g></svg>
